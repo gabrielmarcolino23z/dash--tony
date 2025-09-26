@@ -1,0 +1,10 @@
+supabase
+openai
+python-dotenv
+streamlit
+plotly
+pandas
+wordcloud
+matplotlib
+pillow
+

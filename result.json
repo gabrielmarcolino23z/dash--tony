@@ -1,0 +1,541 @@
+[
+  {
+    "tema": "Integração e configuração do WhatsApp (API oficial, BM, perfil e limites)",
+    "pergunta_unica": "Como integrar e configurar o WhatsApp (API oficial) na Zoppy, incluindo BM, validações, perfil/numero, chips, requisitos e melhores práticas?",
+    "reflexao_agrupamento": "Todas as perguntas tratam da mesma intenção central: habilitar e operar o canal WhatsApp na Zoppy. Incluem variações linguísticas sobre configurar ou integrar o WhatsApp/WhatsApp API, ativação pelo Business Manager (BM), validações (e-mail, BM), perfil do número, uso de chips/linhas, limites e requisitos da API oficial e troubleshooting de configuração. Há também dúvidas sobre integrar sem API oficial (variações em torno da mesma decisão de canal).",
+    "perguntas_agrupadas": [
+      "Como posso configurar o WhatsApp na plataforma?",
+      "Como faço para configurar o WhatsApp na plataforma?",
+      "Como configurar o WhatsApp API na plataforma?",
+      "Como configurar o WhatsApp na plataforma?",
+      "Como faço para integrar o WhatsApp na Zoppy?",
+      "Como posso configurar o WhatsApp API na plataforma?",
+      "Como funciona a configuração do WhatsApp na plataforma?",
+      "Qual o procedimento para ativar o WhatsApp API na plataforma?",
+      "Como funciona a integração do WhatsApp API com a Zoppy?",
+      "Quais são os passos para integrar o WhatsApp API na plataforma?",
+      "Qual o procedimento para integrar o WhatsApp na Zoppy?",
+      "Como faço para configurar o WhatsApp API na plataforma?",
+      "Qual o procedimento para configurar o WhatsApp API na plataforma?",
+      "Tem algum passo a passo para configurar o WhatsApp API na Zoppy?",
+      "Como funciona a integração do WhatsApp na plataforma e quais os requisitos para utilizá-la?",
+      "Como funciona a integração do WhatsApp API oficial na Zoppy?",
+      "Como configurar o perfil do WhatsApp na plataforma?",
+      "Como faço para configurar o WhatsApp no painel do vendedor?",
+      "Como faço para integrar a plataforma com o gerenciador de negócios do Facebook?",
+      "Como funciona a integração com o gerenciador de negócios do Facebook?",
+      "Qual o procedimento para validar o e-mail de integração do WhatsApp?",
+      "Como configurar o WhatsApp na plataforma para evitar erros na API?",
+      "Como funciona a integração do WhatsApp na plataforma e quais limites de mensagens existem?",
+      "Qual o procedimento para integrar o WhatsApp na plataforma e fazer a compra do chip?",
+      "Como funciona a configuração do disparo de mensagens pelo WhatsApp API?",
+      "Como faço para integrar a plataforma Zoppy com o WhatsApp ou outras mensagerias?",
+      "Como posso configurar o envio de mensagens via WhatsApp na plataforma Zoppy?",
+      "Como funciona a configuração do WhatsApp Business com chips virtuais?",
+      "Posso fazer a integração do WhatsApp sem precisar de uma conta API?",
+      "Como integrar o WhatsApp sem usar o API oficial?",
+      "Qual o procedimento para verificar o portfólio empresarial no Facebook para integração com WhatsApp API?",
+      "Como faço para integrar o WhatsApp com a plataforma?"
+    ],
+    "contextos_frequentes": [
+      "Dúvida sobre configuração do WhatsApp",
+      "Ao falar sobre integração do WhatsApp API",
+      "Durante configuração do WhatsApp",
+      "Durante explicação sobre integração do WhatsApp API",
+      "Configuração de canais de comunicação",
+      "Discussão sobre integração do WhatsApp API",
+      "Ao falar sobre a configuração do WhatsApp API e integração",
+      "Validação de BM (Business Manager) e e-mail de integração",
+      "Ao explicar a configuração do WhatsApp API via BM",
+      "Ao explicar sobre API oficial, custos, limites e validações",
+      "Uso de chips virtuais e aquisição/configuração do número",
+      "Durante relato de problemas com API do WhatsApp e dúvidas sobre configuração",
+      "Durante configuração de webhook e mensagens"
+    ],
+    "count_total": 62
+  },
+  {
+    "tema": "Onboarding e implementação da plataforma",
+    "pergunta_unica": "Como funciona o processo de onboarding e implementação da Zoppy, incluindo suporte inicial e prazos?",
+    "reflexao_agrupamento": "As perguntas pedem, de formas diferentes, uma visão do início de uso da plataforma: etapas do onboarding, implementação, prazos e suporte. Apesar das variações de termos (como 'procedimento', 'como é feito', 'quanto tempo leva'), todas expressam a mesma intenção informativa sobre o começo da jornada do cliente.",
+    "perguntas_agrupadas": [
+      "Como funciona o processo de onboarding da Zoppy?",
+      "Como funciona o onboarding e implementação da plataforma?",
+      "Como é feito o onboarding e implementação na plataforma?",
+      "Qual o procedimento para onboarding da Zoppy?",
+      "Como é feito o onboarding na plataforma Zoppy?",
+      "Como funciona o processo de onboarding da plataforma?",
+      "Como é o processo de onboarding e implementação da plataforma?",
+      "Como funciona o suporte na implementação da Zoppy?",
+      "Como funciona o suporte na implementação e onboarding?",
+      "Como fazer o onboarding na Zoppy?",
+      "Como posso começar a usar a plataforma da melhor maneira possível?",
+      "Como é feito o onboarding na plataforma e quanto tempo leva?",
+      "Como funciona o onboarding e implementação na Zoppy?",
+      "Qual o procedimento para onboarding na plataforma?"
+    ],
+    "contextos_frequentes": [
+      "Durante explicação da implementação",
+      "Dúvida geral sobre o processo de início na plataforma",
+      "Ao falar sobre suporte na configuração inicial e treinamento",
+      "Durante explicação do processo de onboarding",
+      "Durante discussão de processo de implementação"
+    ],
+    "count_total": 59
+  },
+  {
+    "tema": "Integrações com e-commerce, ERPs e sistemas (Bling, Tiny, Nuvem Shop, etc.)",
+    "pergunta_unica": "Quais integrações a Zoppy oferece com e-commerces, ERPs e outros sistemas e como realizá-las (incluindo resincronização, migração e prevenção de duplicidade)?",
+    "reflexao_agrupamento": "Todas as perguntas solicitam conexão da Zoppy com sistemas externos (ERPs, e-commerces, SAC, CRM, meios de pagamento, etc.), abrangendo desde 'quais integrações existem' até 'como integrar', 'como reconfigurar' e 'como lidar com migração, sincronização histórica, domínios e duplicidade de pedidos'. A intenção é unificada: entender e executar integrações de dados.",
+    "perguntas_agrupadas": [
+      "Como faço para integrar a plataforma com o site ou outras ferramentas?",
+      "Como faço a integração do meu sistema de ERP com a Zoppy?",
+      "Qual o procedimento para integrar minha loja online com a Zoppy?",
+      "Quais integrações a plataforma suporta?",
+      "Quais integrações a plataforma Zoppy oferece atualmente?",
+      "Qual o procedimento para integração com a Bling?",
+      "Como fazer a integração com o e-commerce na Zoppy?",
+      "Como posso integrar a plataforma com outras ferramentas?",
+      "Qual o procedimento para reconfigurar uma integração que não está puxando os dados corretamente?",
+      "Como faço para integrar a SAC com a Zoppy?",
+      "Quais integrações a plataforma oferece e como realizá-las?",
+      "Como faço para integrar a minha loja virtual com a Zoppy?",
+      "Quais integrações com sistemas de loja a plataforma suporta?",
+      "Como posso fazer a integração com o Bling ou outras plataformas?",
+      "Como funciona a integração da Zoppy com outras plataformas, como Magazord?",
+      "Como funciona a integração com o meu e-commerce e os sistemas de vendas?",
+      "Como faço para integrar a plataforma com o Nuvem Shop ou Bling?",
+      "Como fazer a integração com o sistema Tiny?",
+      "Como realizar a integração com o sistema de pagamento ou ERP?",
+      "Como funciona a integração com o e-commerce e o RP?",
+      "Como fazer a integração da plataforma com outros sistemas?",
+      "Como funciona a integração do meu e-commerce com a Zoppy?",
+      "Como faço para integrar a plataforma com a loja integrada?",
+      "Como fazer a integração com o Tiny e o RP da Bling?",
+      "A Zoppy permite integrar com outras plataformas?",
+      "Como faço para integrar a plataforma com o sistema de vendas ou ERP?",
+      "Como funciona a integração da plataforma com outros sistemas?",
+      "Como funciona a integração do sistema com o site de vendas?",
+      "Qual o procedimento para integrar o sistema de vendas com a Zoppy?",
+      "Como fazer a integração da minha loja com a Zoppy?",
+      "Como faço para integrar minha loja ao Zoppy?",
+      "Como funciona a integração com o CRM e outros sistemas?",
+      "Qual o procedimento para resincronizar os dados do sistema?",
+      "Como evitar a duplicidade de pedidos ao integrar com o e-commerce?",
+      "Como funciona a integração com o Tiny e a separação de pedidos entre plataformas?",
+      "Como faço para sincronizar os dados de vendas e clientes entre a Nuvem Shopping e a plataforma?",
+      "Como faço para integrar a Nuvem Shopping na plataforma sem perder os dados da Trey?",
+      "Como fica em relação às integrações após alteração do domínio de e-mail e site?",
+      "Qual o procedimento para migrar o meu RP para o Bling na Zoppy?",
+      "Qual o procedimento para excluir ou atualizar contatos ou integrações na plataforma?",
+      "Como funciona a integração com o NuvemShop para cupons?",
+      "Como faço para integrar o sistema de vendas do Bling com a Zoppy?",
+      "Como posso vincular os pedidos do Tiny com os vendedores na plataforma?"
+    ],
+    "contextos_frequentes": [
+      "Ao falar sobre integrações e APIs",
+      "Ao discutir integração de sistemas",
+      "Durante explicação de integrações",
+      "Durante tentativa de integração com plataformas (Bling, Tiny, Nuvem Shop, Shopify, WooCommerce, etc.)",
+      "Discussão sobre integração de dados em tempo real e atualização de informações",
+      "Resincronização, migração e prevenção de duplicidade de pedidos",
+      "Integração de cupons e giftback com e-commerce"
+    ],
+    "count_total": 43
+  },
+  {
+    "tema": "Planos, preços, custos e cobrança (inclui coins e WhatsApp API)",
+    "pergunta_unica": "Quais são os planos, preços e como funciona a cobrança na Zoppy (incluindo coins e custos do WhatsApp API)?",
+    "reflexao_agrupamento": "As perguntas variam entre nomes e ordem das palavras, mas todas buscam entender planos, valores, custos por canal (como WhatsApp API), além do modelo de cobrança (coins pré/pós-pago e limites). A intenção comum é precificação e faturamento.",
+    "perguntas_agrupadas": [
+      "Quais são os planos e custos da Zoppy?",
+      "Quais são os planos e preços disponíveis na Zoppy?",
+      "Quais são os planos e custos disponíveis na Zoppy?",
+      "Qual o preço e os planos disponíveis na Zoppy?",
+      "Quais são os planos e custos para usar a Zoppy?",
+      "Quais os planos e custos para usar a plataforma?",
+      "Quais os planos e preços disponíveis na plataforma?",
+      "Quais são os planos e preços da Zoppy?",
+      "Quais são os planos de preços e custos da Zoppy?",
+      "Quais são os planos e custos da plataforma?",
+      "Quais são os custos e planos disponíveis na Zoppy?",
+      "Qual o custo dos planos e como funciona a cobrança?",
+      "Como funciona a aquisição de coins pré-pagas e pós-pagas?",
+      "Como funciona a cobrança de coins e o limite de envios na plataforma?",
+      "Como funciona a cobrança por envios de mensagens na plataforma?",
+      "Como funciona a cobrança pelo uso do WhatsApp API na Zoppy?",
+      "Quais são os custos para usar a API oficial do WhatsApp na Zoppy?",
+      "Qual o custo do uso do WhatsApp API na Zoppy?",
+      "Quais os planos e custos disponíveis na Zoppy?"
+    ],
+    "contextos_frequentes": [
+      "Durante discussão sobre preços e planos",
+      "Ao falar sobre o plano essencial e valores",
+      "Ao discutir planos, custos e moedas digitais (coins)",
+      "Ao explicar custos de WhatsApp API, SMS e e-mail"
+    ],
+    "count_total": 33
+  },
+  {
+    "tema": "Automações de marketing (criação, edição, opções e ativação)",
+    "pergunta_unica": "Como funcionam e como criar, editar e ativar automações de marketing na Zoppy (opções, fluxos, prazos e condições)?",
+    "reflexao_agrupamento": "As perguntas abrangem o funcionamento geral das automações, criação/edição de fluxos, ativação, opções disponíveis e limites/plano Smart. Apesar de exemplos distintos, o objetivo comum é dominar as automações como recurso da plataforma.",
+    "perguntas_agrupadas": [
+      "Como funciona a automação de campanhas na Zoppy?",
+      "Como funciona a automação de campanhas de marketing na Zoppy?",
+      "Como funciona a automação de marketing na Zoppy?",
+      "Como criar e gerenciar automações de marketing na Zoppy?",
+      "Como posso criar e editar fluxos de automação na Zoppy?",
+      "Qual o procedimento para criar automações e editar as existentes?",
+      "Como editar as automações, como prazos e condições?",
+      "Quais funcionalidades de automação de marketing a plataforma oferece?",
+      "É possível criar automações de mensagens na plataforma?",
+      "Quais são as opções de automação disponíveis na Zoppy?",
+      "Qual o procedimento para ativar as automações de marketing na Zoppy?",
+      "Como funcionam as automações de marketing na plataforma?",
+      "Como funciona a automação de mensagens na Zoppy?",
+      "Como funciona a automação de fluxos na plataforma?",
+      "Qual o procedimento para criar automações de marketing na plataforma?",
+      "Como funciona a automação de campanhas e tarefas manuais?",
+      "Como funciona a automação de campanhas e fluxos na plataforma?",
+      "Como funciona a automação de fluxos de relacionamento e vendas na plataforma?",
+      "Como funciona a automação de campanhas e fluxos na Zoppy?",
+      "É possível criar automações de marketing na Zoppy?",
+      "Qual o procedimento para criar um fluxo de automação na Zoppy?",
+      "Como criar um fluxo de automação com os fluxos pré-programados do plano Smart?",
+      "Qual o limite de automações no plano Smart e como posso criar mais?",
+      "Como ativar ou desativar fluxos de automação na plataforma?",
+      "Como ativar fluxos de automação de forma retroativa ou não?",
+      "Como posso configurar campanhas de automação na Zoppy?"
+    ],
+    "contextos_frequentes": [
+      "Durante configuração de fluxos e automações",
+      "Dúvida sobre automações de marketing",
+      "Ao explicar fluxos de automação e gatilhos",
+      "Ao discutir opções, limites e plano Smart"
+    ],
+    "count_total": 31
+  },
+  {
+    "tema": "Campanhas (criação, disparo, segmentação e agendamento)",
+    "pergunta_unica": "Como criar, configurar e disparar campanhas na Zoppy (pontuais, em massa, por canal e agendadas), aproveitando segmentos e planilhas?",
+    "reflexao_agrupamento": "Embora algumas perguntas foquem canal (WhatsApp/SMS/e-mail) e outras em segmentação ou planilhas, a intenção central é operação de campanhas: criar, configurar, segmentar, agendar e disparar campanhas, incluindo casos pontuais e em massa.",
+    "perguntas_agrupadas": [
+      "Como posso criar campanhas de marketing na plataforma?",
+      "Como configurar campanhas de envio de mensagens por canais diferentes?",
+      "Como fazer o envio de campanhas de forma automática ou agendada?",
+      "Como posso configurar o envio de campanhas por SMS e WhatsApp?",
+      "Como criar e ativar campanhas na Zoppy?",
+      "Como criar uma campanha de disparo pontual via WhatsApp ou email?",
+      "Posso fazer campanhas pontuais usando segmentos ou preciso usar fluxos automáticos?",
+      "Como posso configurar o horário de disparo de campanhas e fluxos?",
+      "Como fazer o disparo de campanhas pontuais na plataforma?",
+      "Como criar campanhas de disparo em massa na Zoppy?",
+      "Como faço para ativar e configurar campanhas de marketing na plataforma?",
+      "Qual o procedimento para criar campanhas na Zoppy?",
+      "Qual o procedimento para criar campanhas e automações na plataforma?",
+      "Como posso criar uma campanha de mensagens pelo WhatsApp para clientes que compraram em uma data específica?",
+      "Como posso configurar o envio de campanhas pelo WhatsApp na plataforma?",
+      "Como configurar campanhas de disparo na Zoppy?",
+      "Como criar e programar campanhas na plataforma?",
+      "Como criar campanhas e segmentar o público na Zoppy?",
+      "Como faço para criar e configurar campanhas na plataforma?",
+      "Como criar campanhas de marketing na Zoppy?",
+      "Como faço para criar uma campanha de disparo para clientes do WhatsApp já cadastrados?",
+      "Como funciona a criação de campanhas e segmentação de público na plataforma?",
+      "Como criar campanhas de disparo em massa na Zoppy?"
+    ],
+    "contextos_frequentes": [
+      "Ao discutir campanhas e comunicações",
+      "Ao falar sobre disparo de mensagens e campanhas",
+      "Ao explicar sobre campanhas pontuais e agendamento",
+      "Dúvida sobre configuração de campanhas e segmentação",
+      "Envio de campanhas por segmentos e por planilhas"
+    ],
+    "count_total": 22
+  },
+  {
+    "tema": "Relatórios e dashboards",
+    "pergunta_unica": "Como criar, acompanhar, configurar e validar relatórios e dashboards na Zoppy?",
+    "reflexao_agrupamento": "As variações cobrem geração, visualização, configuração e validação de relatórios/dashboards, incluindo exemplos específicos (vendas mensais, campanhas, painel do vendedor). A intenção é a mesma: entendimento e uso dos recursos analíticos.",
+    "perguntas_agrupadas": [
+      "Como funciona a geração de relatórios e dashboards na Zoppy?",
+      "Como gerar relatórios e dashboards na plataforma?",
+      "Como gerar relatórios e dashboards na Zoppy?",
+      "Como posso criar relatórios e dashboards na Zoppy?",
+      "Como posso gerar relatórios e dashboards na Zoppy?",
+      "Como funciona a geração de relatórios e dashboards na plataforma?",
+      "Como posso acompanhar os relatórios e dashboards na plataforma?",
+      "Quais relatórios e dashboards estão disponíveis na plataforma?",
+      "Como faço para configurar os relatórios e dashboards?",
+      "Como gerar relatórios de vendas do mês de agosto na plataforma?",
+      "Como posso gerar relatórios de campanhas na Zoppy?",
+      "Quais funcionalidades de relatórios e dashboards a plataforma oferece?",
+      "Como faço para gerar relatórios e dashboards na Zoppy?",
+      "Como funciona a criação de relatórios e dashboards na Zoppy?",
+      "Qual o procedimento para validar os relatórios e dashboards na plataforma?"
+    ],
+    "contextos_frequentes": [
+      "Ao falar sobre relatórios e análises",
+      "Durante análise de relatórios e dashboards",
+      "Ao mencionar o painel do vendedor e relatórios de tarefas",
+      "Dúvida sobre relatórios e análise de dados",
+      "Ao explicar as funcionalidades de relatórios e dashboards"
+    ],
+    "count_total": 18
+  },
+  {
+    "tema": "Modelos de mensagem e personalização (WhatsApp, e-mail, SMS)",
+    "pergunta_unica": "Como criar, editar, aprovar e personalizar modelos de mensagens (WhatsApp, e-mail e SMS), incluindo variáveis e design/HTML?",
+    "reflexao_agrupamento": "Estas perguntas compartilham a intenção de configurar conteúdo das comunicações: criação/edição de modelos, aprovação (WhatsApp/Meta), personalização com variáveis, e customização visual (templates, HTML, design).",
+    "perguntas_agrupadas": [
+      "Qual o procedimento para configurar os modelos de mensagem de pós-venda, aniversário, NPS e giftback?",
+      "Como criar modelos de mensagem na plataforma?",
+      "Como faço para criar e aprovar modelos de mensagens no WhatsApp?",
+      "Como criar e editar modelos de mensagem na plataforma?",
+      "Como faço para criar e editar os modelos de mensagem para automações e campanhas?",
+      "Qual o procedimento para criar modelos de mensagens de WhatsApp, e-mail e SMS?",
+      "Como criar modelos de mensagens de WhatsApp na plataforma?",
+      "Como funciona a criação e aprovação de modelos de mensagem no WhatsApp?",
+      "Como faço para configurar os modelos de mensagens na plataforma?",
+      "Como criar ou editar modelos de mensagens na plataforma?",
+      "Como editar modelos de mensagens na plataforma?",
+      "É possível personalizar variáveis nas mensagens, como valor e produto?",
+      "Como faço para personalizar os modelos de mensagem de campanhas e fluxos?",
+      "Como posso editar ou criar modelos de e-mail na plataforma?",
+      "Como montar um design de e-mail usando a plataforma, e se é possível subir um código HTML personalizado?",
+      "Como posso ajustar as mensagens automáticas de boas-vindas, carrinho abandonado e outros fluxos de automação?",
+      "Como faço para criar modelos de mensagens personalizadas?"
+    ],
+    "contextos_frequentes": [
+      "Ao explicar sobre templates de mensagens e personalização",
+      "Durante personalização de mensagens e variáveis",
+      "Ao falar sobre modelos de mensagens para SAC e automações",
+      "Ao falar sobre modelos de mensagens padrão e aprovação pela Meta",
+      "Dúvida sobre criação e edição de modelos de mensagem"
+    ],
+    "count_total": 17
+  },
+  {
+    "tema": "Segmentação de clientes (RFM, produto, origem e dinâmicos)",
+    "pergunta_unica": "Como criar segmentos de clientes na Zoppy (por RFM, produto/comportamento, origem/loja, giftbacks ativos e outras regras)?",
+    "reflexao_agrupamento": "Apesar de exemplos diferentes (RFM, produto, origem, giftbacks, campanhas), todas as perguntas focam na capacidade de segmentar clientes com regras e filtros. O objetivo é selecionar públicos com base em atributos e comportamentos.",
+    "perguntas_agrupadas": [
+      "Como faço para criar segmentos de clientes na plataforma?",
+      "Como fazer a segmentação de clientes para campanhas específicas?",
+      "Como criar e segmentar públicos para campanhas?",
+      "Como criar um segmento baseado na origem do pedido, por exemplo, loja física ou site?",
+      "Como criar um segmento de giftbacks ativos que se atualize automaticamente?",
+      "Como funciona a segmentação de clientes por produto ou comportamento?",
+      "Como fazer a segmentação de clientes dentro da plataforma, por exemplo, usando a matriz RFM?",
+      "Como faço para criar segmentos de clientes para campanhas de marketing?",
+      "Como funciona a segmentação de clientes por perfil RFM ou por produto?",
+      "Posso separar clientes de diferentes lojas ou canais na campanha?",
+      "Como criar segmentos de clientes na plataforma?",
+      "Como funciona a segmentação de clientes para campanhas e automações?",
+      "Como funciona a classificação dos clientes na matriz RFM?"
+    ],
+    "contextos_frequentes": [
+      "Ao falar sobre segmentação de clientes e filtros por perfil",
+      "Ao discutir criação de segmentos baseados em RFM, afinidade, localização",
+      "Dúvida sobre segmentação por loja de origem",
+      "Segmentação dinâmica por status (ex.: giftbacks ativos)"
+    ],
+    "count_total": 15
+  },
+  {
+    "tema": "Giftback e cashback (fluxos, regras e cupons)",
+    "pergunta_unica": "Como configurar e operar o giftback/cashback na Zoppy (fluxos, cupons, importação, valores e consulta de saldos)?",
+    "reflexao_agrupamento": "As perguntas tratam da mesma funcionalidade de recompensa: criação/registro/integração de giftback, automações e mensagens do fluxo, geração de cupons, importação de saldos e parâmetros (mínimo, consulta de saldo).",
+    "perguntas_agrupadas": [
+      "Como funciona a configuração do cashback retroativo?",
+      "É possível importar dados de cashback de outro sistema para a Zoppy?",
+      "Como criar e registrar o uso de giftback na plataforma?",
+      "Como funciona a integração para geração de cupons de desconto e cashback na plataforma?",
+      "Como funciona a automação de mensagens no fluxo de giftback?",
+      "Como funciona a integração do Gift Back na plataforma?",
+      "Qual o procedimento para ativar o fluxo de Gift Back?",
+      "Como funciona a automação de fluxo de pós-venda e gift back?",
+      "Tem como criar cupons ou giftbacks manualmente, sem precisar de um pedido?",
+      "Como funciona a geração automática de cupons de giftback?",
+      "Qual o procedimento para criar uma campanha de cashback na plataforma?",
+      "Como posso consultar quanto saldo de cupons ou cashback tenho disponível na plataforma?",
+      "Qual o valor mínimo para o gift back e como configurar essa variável?"
+    ],
+    "contextos_frequentes": [
+      "Durante explicação sobre cupons e giftback",
+      "Ao discutir o fluxo de cashback e automações de recompensa",
+      "Ao falar sobre importação de dados de cashback",
+      "Dúvida sobre automações de mensagens e fluxo de giftback"
+    ],
+    "count_total": 13
+  },
+  {
+    "tema": "Importação de dados, planilhas e histórico",
+    "pergunta_unica": "Como importar e migrar dados para a Zoppy (clientes, pedidos, leads), incluindo formatos de planilha e histórico?",
+    "reflexao_agrupamento": "Todas as perguntas buscam inserir dados na plataforma via planilhas ou migração: formatos aceitos, upload de clientes/pedidos, importação de leads, migração de contatos legados e puxar históricos de vendas/clientes.",
+    "perguntas_agrupadas": [
+      "Como faço para subir as planilhas de clientes e pedidos na Zoppy?",
+      "Quais são os formatos de planilha aceitos para importar clientes e pedidos na Zoppy?",
+      "Como faço para importar meus dados de clientes e vendas para a Zoppy?",
+      "Como faço para subir uma base de clientes usando planilha no sistema?",
+      "Como posso subir planilhas de clientes na plataforma?",
+      "Qual o procedimento para subir uma planilha de clientes na plataforma?",
+      "Como faço para migrar os clientes antigos do sistema de telefone para a plataforma?",
+      "Como fazer a integração da minha base de contatos que não está na plataforma, como leads de formulários do site?",
+      "Como funciona a importação de contatos e pedidos na plataforma?",
+      "Como faço para subir dados de clientes e pedidos via planilha?",
+      "Qual o procedimento para puxar informações de vendas anteriores?",
+      "Qual o prazo para puxar os dados históricos de clientes e pedidos?",
+      "Como posso alimentar clientes manualmente na plataforma, especialmente clientes do WhatsApp?",
+      "Qual o procedimento para subir minha base de clientes do WhatsApp na plataforma?"
+    ],
+    "contextos_frequentes": [
+      "Durante upload de planilhas e cadastro de clientes",
+      "Ao falar sobre importação de dados de clientes via planilha",
+      "Tentativa de importação de listas de clientes e pedidos",
+      "Importação de contatos de formulários do site",
+      "Importação de dados históricos"
+    ],
+    "count_total": 13
+  },
+  {
+    "tema": "Canais de comunicação (SMS, e-mail e WhatsApp) – configuração e envios automáticos",
+    "pergunta_unica": "Como configurar os canais (e-mail, SMS e WhatsApp) na Zoppy e habilitar envios automáticos/por API?",
+    "reflexao_agrupamento": "Embora algumas perguntas citem canais específicos, todas visam configurar mensageria multicanal na plataforma (definições de canais, envios automáticos, integração e substituição de canal nas automações).",
+    "perguntas_agrupadas": [
+      "Como faço a configuração do envio de mensagens por WhatsApp, email e SMS?",
+      "Qual o procedimento para configurar o envio automático de e-mails e SMS?",
+      "Como funciona a configuração de mensagens automáticas por WhatsApp, e-mail e SMS?",
+      "Quais canais de comunicação posso usar na Zoppy?",
+      "Como fazer a integração dos canais de comunicação (email, WhatsApp, SMS)?",
+      "Como configurar os canais de comunicação, como WhatsApp e SMS?",
+      "Como faço para integrar a plataforma com a plataforma de e-mail, WhatsApp ou SMS na Zoppy?",
+      "Como funciona a configuração de mensagens automáticas via WhatsApp e SMS na Zoppy?",
+      "Como funciona a configuração do SMS na plataforma?",
+      "Como faço para configurar o envio automático de mensagens pelo API?",
+      "É necessário ter a integração do WhatsApp para usar as automações de mensagens?",
+      "Posso substituir o WhatsApp por SMS nas automações?"
+    ],
+    "contextos_frequentes": [
+      "Ao falar sobre configuração de mensageria",
+      "Configuração de mensagens automáticas e automações",
+      "Ao explicar sobre configurações de canais e webhook",
+      "Durante explicação sobre automações e campanhas"
+    ],
+    "count_total": 12
+  },
+  {
+    "tema": "Pós-venda, NPS e aniversário (automações específicas)",
+    "pergunta_unica": "Como configurar e ajustar fluxos de pós-venda, NPS e aniversário (canais, delays e segmentação por origem) na Zoppy?",
+    "reflexao_agrupamento": "Estas perguntas têm foco em automações de relacionamento específicas (pós-venda, NPS, aniversário), incluindo separação por origem (site/loja), alteração de canais e ajustes de tempo (delay). A intenção é configurar corretamente esses fluxos.",
+    "perguntas_agrupadas": [
+      "Como funciona a automação de mensagens de pós-venda e aniversário?",
+      "Como funciona a automação de pós-venda na plataforma?",
+      "Como fazer a automação de mensagens de aniversário ou pesquisa de satisfação?",
+      "É possível criar um fluxo de aniversário separado do fluxo de pós-venda?",
+      "Tem como criar um fluxo de pós-venda diferente para clientes do site e clientes da loja física?",
+      "Posso alterar o canal de comunicação do fluxo de pós-venda de e-mail para WhatsApp?",
+      "Como funciona a automação de fluxo de pós-venda e qual o prazo ideal para o delay?",
+      "Posso alterar o período de delay para o fluxo de pós-venda?",
+      "Como faço para ativar o fluxo de NPS e ajustar o delay de envio?",
+      "Como faço para criar e ativar fluxos automáticos de pós-venda na Zoppy?",
+      "Como criar e automatizar fluxos de pós-venda na plataforma?",
+      "Qual o procedimento para ativar um fluxo de automação após a entrega do pedido?",
+      "Como faço para criar uma automação de pós-venda na Zoppy?"
+    ],
+    "contextos_frequentes": [
+      "Ao falar sobre fluxos de aniversário e NPS",
+      "Dúvida sobre fluxo de automação de pós-venda",
+      "Ao discutir o tempo de delay para o fluxo de pós-venda",
+      "Ao falar sobre mudança de canais no fluxo de automação",
+      "Ao explicar os fluxos de automação de relacionamento"
+    ],
+    "count_total": 11
+  },
+  {
+    "tema": "CRM, vendas e painel do vendedor",
+    "pergunta_unica": "Quais recursos de CRM e vendas a Zoppy oferece e como usar o painel do vendedor (tarefas, disparo/manual e lançamentos)?",
+    "reflexao_agrupamento": "As perguntas convergem para capacidades de CRM e operação do painel do vendedor: gestão de vendas, tarefas, disparos manuais e acompanhamento de atividades. A intenção é entender e usar o módulo comercial.",
+    "perguntas_agrupadas": [
+      "Como funciona a gestão de vendas na plataforma?",
+      "A plataforma de vocês tem CRM disponível?",
+      "Como posso acompanhar o status das tarefas realizadas pelos vendedores?",
+      "Como funciona o painel de vendas e comunicação pelo WhatsApp?",
+      "Como funciona o disparo manual de mensagens na plataforma?",
+      "Qual o procedimento para ativar campanhas de disparo de mensagens pelo painel do vendedor?",
+      "Como faço para lançar vendas manualmente na plataforma?",
+      "Como configurar o disparo manual de mensagens na Zoppy?",
+      "Como funciona a gestão de clientes na plataforma, incluindo o histórico de produtos?"
+    ],
+    "contextos_frequentes": [
+      "Dúvida sobre funcionalidades de CRM e vendas",
+      "Durante explicação de funcionalidades de CRM e vendas",
+      "Ao falar sobre o painel de tarefas e relatórios de atividades",
+      "Ao explicar sobre o painel do vendedor"
+    ],
+    "count_total": 8
+  },
+  {
+    "tema": "Testes, validações e monitoramento de envio",
+    "pergunta_unica": "Como validar e testar envios (e-mail/WhatsApp) e monitorar a entrega de mensagens na Zoppy?",
+    "reflexao_agrupamento": "As perguntas têm a mesma intenção operacional: garantir que os envios funcionem. Cobrem validação de e-mail, testes de disparos e verificação de recebimento (incluindo mensagens de giftback).",
+    "perguntas_agrupadas": [
+      "Como funciona a validação do e-mail na plataforma?",
+      "Como faço para validar meu e-mail na plataforma?",
+      "Como posso verificar se os clientes estão recebendo as mensagens pelo WhatsApp?",
+      "Como testar o envio de mensagens pelo WhatsApp na plataforma?",
+      "Como verificar se os clientes receberam o Gift Cash ou Gift Back pelo WhatsApp?",
+      "Como posso testar o envio de mensagens na plataforma?"
+    ],
+    "contextos_frequentes": [
+      "Durante configuração inicial",
+      "Durante validação do e-mail de disparo",
+      "Dúvidas sobre o envio e recebimento de mensagens pelo WhatsApp",
+      "Tentativa de realizar testes de mensagens no WhatsApp",
+      "Ao falar sobre testes de modelos de mensagem e disparos"
+    ],
+    "count_total": 6
+  },
+  {
+    "tema": "Carrinho abandonado (automação e ativação, inclusive via WhatsApp)",
+    "pergunta_unica": "Como configurar e ativar a automação de carrinho abandonado na Zoppy (incluindo disparo via WhatsApp)?",
+    "reflexao_agrupamento": "As questões giram em torno da mesma automação específica: carrinho abandonado, sua configuração e ativação, inclusive quando o disparo ocorre via WhatsApp.",
+    "perguntas_agrupadas": [
+      "Como funciona a automação de mensagens de carrinho abandonado?",
+      "Como funciona a automação de carrinho abandonado na Zoppy?",
+      "Como faço para ativar a automação de carrinho abandonado na Zoppy?",
+      "Qual o procedimento para ativar o fluxo de automação de carrinho abandonado com WhatsApp?"
+    ],
+    "contextos_frequentes": [
+      "Ao falar sobre automações de recuperação de carrinhos",
+      "Configuração do fluxo de carrinho abandonado com WhatsApp",
+      "Questão sobre fluxos de automação específicos"
+    ],
+    "count_total": 4
+  },
+  {
+    "tema": "Acesso e login",
+    "pergunta_unica": "Como acessar o dashboard da Zoppy pelo site?",
+    "reflexao_agrupamento": "Tema pontual e direto sobre acesso à plataforma.",
+    "perguntas_agrupadas": [
+      "Como faço para acessar o dashboard da Zoppy pelo site?"
+    ],
+    "contextos_frequentes": [
+      "Ao perguntar sobre login e acesso ao dashboard"
+    ],
+    "count_total": 1
+  },
+  {
+    "tema": "Pop-ups no site para promoções/cashback",
+    "pergunta_unica": "A Zoppy oferece funcionalidade de pop-up no site para comunicar cashback ou promoções?",
+    "reflexao_agrupamento": "Pergunta isolada, mas clara, sobre um recurso específico de comunicação no site (pop-up), relacionado a campanhas e fidelização.",
+    "perguntas_agrupadas": [
+      "A plataforma oferece alguma funcionalidade de pop-up para informar cashback ou promoções?"
+    ],
+    "contextos_frequentes": [
+      "Ao falar sobre estratégias de fidelização e comunicação no site"
+    ],
+    "count_total": 1
+  }
+]

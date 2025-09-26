@@ -1,0 +1,3646 @@
+{
+  "total_reunioes_processadas": 50,
+  "reunioes_com_erro": 0,
+  "total_perguntas_unicas": 398,
+  "ranking_geral": [
+    {
+      "pergunta": "Como configurar templates de WhatsApp na Zoppy?",
+      "count": 46,
+      "percent": "92.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Durante demonstração das automações de mensageria",
+        "Ao falar sobre criação de mensagens e modelos de comunicação"
+      ]
+    },
+    {
+      "pergunta": "Como funciona o onboarding e a implementação da plataforma?",
+      "count": 3,
+      "percent": "6.0%",
+      "categoria": "Onboarding",
+      "contextos_frequentes": [
+        "Ao entender o processo de instalação e início de uso",
+        "Ao explicar o processo de onboarding e suporte técnico",
+        "Durante o processo de início de uso e configuração"
+      ]
+    },
+    {
+      "pergunta": "Como funciona o onboarding e a implementação inicial na plataforma?",
+      "count": 3,
+      "percent": "6.0%",
+      "categoria": "Onboarding",
+      "contextos_frequentes": [
+        "Ao solicitar informações sobre suporte na configuração inicial",
+        "Ao discutir o suporte na implementação e o acompanhamento inicial",
+        "Ao discutir o processo de início de uso da plataforma"
+      ]
+    },
+    {
+      "pergunta": "Quais funcionalidades de relatórios e dashboards a Zoppy oferece?",
+      "count": 3,
+      "percent": "6.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Ao explorar as opções de relatórios na plataforma",
+        "Ao mencionar a necessidade de acompanhar automações e campanhas",
+        "Ao mencionar os relatórios de matriz RFM, histórico de clientes e vendas"
+      ]
+    },
+    {
+      "pergunta": "Quais integrações com outras ferramentas a plataforma oferece?",
+      "count": 3,
+      "percent": "6.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao discutir integrações com Bling, Trey e outros sistemas",
+        "Ao discutir integrações com Bling, Nuvem Shop e outras plataformas",
+        "Ao mencionar integrações com sistemas de pedidos, planilhas e outros canais"
+      ]
+    },
+    {
+      "pergunta": "Como fazer a integração do WhatsApp API na plataforma?",
+      "count": 3,
+      "percent": "6.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao explicar a instalação do WhatsApp API e automações relacionadas",
+        "Ao explicar as opções de canais de mensageria, incluindo WhatsApp API",
+        "Ao falar sobre a configuração do WhatsApp API e custos associados"
+      ]
+    },
+    {
+      "pergunta": "Como faço para integrar o WhatsApp API na Zoppy?",
+      "count": 2,
+      "percent": "4.0%",
+      "categoria": "Configuração|Mensageria",
+      "contextos_frequentes": [
+        "Ao discutir configuração do WhatsApp para automações e campanhas",
+        "Ao discutir sobre ativação do WhatsApp API e número de telefone"
+      ]
+    },
+    {
+      "pergunta": "Qual o preço e os planos disponíveis na Zoppy?",
+      "count": 2,
+      "percent": "4.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao discutir preços e planos",
+        "Ao solicitar informações sobre custos e planos"
+      ]
+    },
+    {
+      "pergunta": "Como faço para configurar o envio de e-mails, WhatsApp e SMS na plataforma?",
+      "count": 2,
+      "percent": "4.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao falar sobre configuração de canais de mensageria",
+        "Ao perguntar sobre configuração de canais de mensageria"
+      ]
+    },
+    {
+      "pergunta": "Quais relatórios e dashboards estão disponíveis na plataforma para análise de vendas e clientes?",
+      "count": 2,
+      "percent": "4.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Ao falar sobre relatórios e dashboards",
+        "Ao discutir sobre relatórios e dashboards disponíveis"
+      ]
+    },
+    {
+      "pergunta": "Quais relatórios e dashboards estão disponíveis na plataforma?",
+      "count": 2,
+      "percent": "4.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Ao falar sobre relatórios e visualizações de desempenho",
+        "Ao solicitar informações sobre análise de dados e desempenho"
+      ]
+    },
+    {
+      "pergunta": "Quais são os planos e preços disponíveis na Zoppy?",
+      "count": 2,
+      "percent": "4.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao buscar informações sobre custos e planos",
+        "Durante discussão sobre planos semestrais e volume de disparos"
+      ]
+    },
+    {
+      "pergunta": "Como configurar o envio de e-mails na Zoppy?",
+      "count": 2,
+      "percent": "4.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Durante tentativa de configurar campanhas de email",
+        "Ao discutir disparos de e-mail marketing e configuração de disparos"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a integração do WhatsApp API na plataforma?",
+      "count": 2,
+      "percent": "4.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao discutir a configuração do WhatsApp API e suas funcionalidades",
+        "Ao discutir a configuração do WhatsApp API e custos"
+      ]
+    },
+    {
+      "pergunta": "Qual o custo para usar o WhatsApp API na plataforma?",
+      "count": 2,
+      "percent": "4.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao falar sobre custos de disparo pelo WhatsApp API",
+        "Ao falar sobre coins, custos de disparo e planos"
+      ]
+    },
+    {
+      "pergunta": "Quais são os planos e preços disponíveis para a plataforma?",
+      "count": 2,
+      "percent": "4.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao questionar sobre preços e planos",
+        "Ao falar sobre planos essenciais e limitações de funcionalidades"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a automação de recuperação de carrinho abandonado?",
+      "count": 2,
+      "percent": "4.0%",
+      "categoria": "Automação de vendas",
+      "contextos_frequentes": [
+        "Ao explicar o fluxo de recuperação de carrinho e envio de mensagens automáticas",
+        "Ao configurar fluxos de recuperação de vendas"
+      ]
+    },
+    {
+      "pergunta": "Qual o limite de automações que posso criar no plano Smart?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao perguntar sobre limites de automações no plano atual"
+      ]
+    },
+    {
+      "pergunta": "Como posso editar as automações padrão, como o cashback, na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automações",
+      "contextos_frequentes": [
+        "Ao solicitar informações sobre edição de automações existentes"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a configuração do envio de mensagens em horários específicos, por exemplo, em horários diferentes do dia?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao questionar sobre o agendamento de envio de mensagens"
+      ]
+    },
+    {
+      "pergunta": "É possível importar dados de cashback de outro sistema, como a NUMUS, para a Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao perguntar sobre importação de dados de cashback de sistemas externos"
+      ]
+    },
+    {
+      "pergunta": "Como faço para criar cashback retroativo para clientes que já compraram antes de usar a plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao questionar sobre geração de cashback retroativo"
+      ]
+    },
+    {
+      "pergunta": "Existe uma forma de importar uma planilha com vendas anteriores para gerar cashback retroativo?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Importação",
+      "contextos_frequentes": [
+        "Ao perguntar sobre importação de planilhas de vendas para cashback"
+      ]
+    },
+    {
+      "pergunta": "Como posso criar diferentes campanhas segmentadas por loja ou canal de venda?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao questionar sobre segmentação de campanhas por loja ou canal"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a configuração do opt-in para envios via WhatsApp, e-mail ou SMS?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao perguntar sobre a questão do opt-in e conformidade com LGPD"
+      ]
+    },
+    {
+      "pergunta": "Como posso verificar quantos clientes receberam minhas mensagens e quantas falharam?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Ao solicitar informações sobre retorno de envios de campanhas"
+      ]
+    },
+    {
+      "pergunta": "É possível agendar o envio de campanhas com data e hora específicas?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao questionar sobre agendamento de campanhas"
+      ]
+    },
+    {
+      "pergunta": "Como registrar o uso de giftback de forma manual ou parcial, como usar metade de um giftback?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao perguntar sobre registro manual de uso de giftback"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a configuração do WhatsApp API com chips virtuais ou números físicos?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao questionar sobre configuração do WhatsApp API"
+      ]
+    },
+    {
+      "pergunta": "Posso criar diferentes fluxos de cashback para diferentes lojas ou segmentos?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao perguntar sobre segmentação de cashback por loja ou segmento"
+      ]
+    },
+    {
+      "pergunta": "Como posso bloquear ou excluir clientes de receberem cashback ou campanhas específicas?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao questionar sobre exclusão ou bloqueio de clientes de campanhas"
+      ]
+    },
+    {
+      "pergunta": "A plataforma permite integrar o meu sistema de RP, como o Links Microviz?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao falar sobre integração do sistema de gestão de vendas com a plataforma"
+      ]
+    },
+    {
+      "pergunta": "Como faço para configurar o envio de campanhas programadas pelo WhatsApp, SMS ou e-mail na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação|Mensageria",
+      "contextos_frequentes": [
+        "Ao discutir automações de campanhas e agendamento de envios"
+      ]
+    },
+    {
+      "pergunta": "Quais são os planos de preços e planos disponíveis na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao solicitar informações sobre custos e planos"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a automação de fluxo de clientes que estão há mais de 90 dias sem comprar?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação|Relatórios",
+      "contextos_frequentes": [
+        "Ao falar sobre campanhas de reativação de clientes inativos"
+      ]
+    },
+    {
+      "pergunta": "Como faço para criar segmentos de clientes por cidade ou por comportamento na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM|Marketing",
+      "contextos_frequentes": [
+        "Ao discutir segmentação de público para campanhas específicas"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a automação de mensagens de carrinho abandonado na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação|Mensageria",
+      "contextos_frequentes": [
+        "Ao falar sobre recuperação de vendas por mensagens automáticas"
+      ]
+    },
+    {
+      "pergunta": "A plataforma permite criar relatórios e dashboards personalizados?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Ao solicitar informações sobre relatórios e análise de dados"
+      ]
+    },
+    {
+      "pergunta": "Qual o procedimento para onboarding e implementação da plataforma na minha loja?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Onboarding|Implementação",
+      "contextos_frequentes": [
+        "Ao falar sobre o processo de início de uso da plataforma"
+      ]
+    },
+    {
+      "pergunta": "A plataforma de vocês tem integração com outros sistemas de CRM?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao questionar sobre a existência de um CRM na plataforma"
+      ]
+    },
+    {
+      "pergunta": "A plataforma permite automações de marketing e fluxos de mensagens personalizadas?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao discutir automações de marketing e fluxos de mensagens"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a integração da Zoppy com o meu e-commerce e outras ferramentas que já uso?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao discutir integrações com outras plataformas"
+      ]
+    },
+    {
+      "pergunta": "Qual o processo de onboarding e implementação da plataforma na minha loja?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Onboarding",
+      "contextos_frequentes": [
+        "Ao falar sobre onboarding e implementação"
+      ]
+    },
+    {
+      "pergunta": "Qual o custo para usar a ferramenta de disparo de mensagens via API do WhatsApp na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao discutir custos de disparo de mensagens e integração do WhatsApp"
+      ]
+    },
+    {
+      "pergunta": "Como faço para criar segmentos de clientes na Zoppy usando a matriz RFM?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao explicar a criação de segmentos para campanhas personalizadas"
+      ]
+    },
+    {
+      "pergunta": "Como configurar automações de fluxo na Zoppy para campanhas de pós-venda ou fidelização?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao falar sobre automações de jornadas de comunicação"
+      ]
+    },
+    {
+      "pergunta": "Quais são as opções de disparo de campanhas na Zoppy e como elas funcionam?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao explicar os tipos de disparos via campanha e fluxo"
+      ]
+    },
+    {
+      "pergunta": "Como criar e personalizar cupons de desconto na Zoppy para campanhas específicas?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao falar sobre criação de cupons e disparo de mensagens personalizadas"
+      ]
+    },
+    {
+      "pergunta": "Como fazer a integração da plataforma com o Nuvem Shopping na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao discutir a integração com plataformas de e-commerce"
+      ]
+    },
+    {
+      "pergunta": "Como consultar o histórico de compras e dados de clientes na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao explicar a análise de clientes e pedidos na plataforma"
+      ]
+    },
+    {
+      "pergunta": "Como configurar o envio de mensagens por e-mail na Zoppy e qual o custo por disparo?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao falar sobre campanhas de e-mail e custos de disparo"
+      ]
+    },
+    {
+      "pergunta": "Como criar modelos de mensagens com variáveis personalizadas na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao explicar a personalização de mensagens com variáveis"
+      ]
+    },
+    {
+      "pergunta": "Quais funcionalidades de CRM e relatórios a plataforma oferece?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Ao entender as opções de relatórios e dashboards na plataforma"
+      ]
+    },
+    {
+      "pergunta": "Como faço a configuração de e-mail, WhatsApp e SMS na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao discutir a configuração de canais de comunicação"
+      ]
+    },
+    {
+      "pergunta": "Como funcionam as automações de mensageria na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao explorar as automações de campanhas e fluxos de comunicação"
+      ]
+    },
+    {
+      "pergunta": "Quais são os preços e planos disponíveis na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao discutir custos e planos de assinatura"
+      ]
+    },
+    {
+      "pergunta": "Como integrar a Zoppy com outras ferramentas, como Bling ou Nuvem Shop?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao falar sobre integrações com sistemas de gestão e e-commerce"
+      ]
+    },
+    {
+      "pergunta": "Qual o procedimento para configurar o envio de e-mails automáticos na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao falar sobre automações de e-mail para pós-venda e feedback"
+      ]
+    },
+    {
+      "pergunta": "Como faço para editar os modelos de mensagens de WhatsApp, e-mail e painel do vendedor?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Modelos de mensagem",
+      "contextos_frequentes": [
+        "Ao explicar sobre personalização de modelos de mensagens"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a integração do WhatsApp na plataforma? Preciso configurar alguma coisa específica?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao falar sobre o uso do WhatsApp Web e configuração do WhatsApp na plataforma"
+      ]
+    },
+    {
+      "pergunta": "Qual o custo dos planos e como funciona o abatimento do valor do plano com as ações realizadas?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao discutir sobre planos, créditos e abatimentos"
+      ]
+    },
+    {
+      "pergunta": "Como faço para configurar o fluxo de automação de pós-venda e definir os prazos de envio das mensagens?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao explicar sobre automações de pós-venda e prazos de envio"
+      ]
+    },
+    {
+      "pergunta": "É possível personalizar as mensagens de aniversário, pós-venda e NPS de acordo com minha marca?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Modelos de mensagem",
+      "contextos_frequentes": [
+        "Ao falar sobre personalização de modelos de mensagens"
+      ]
+    },
+    {
+      "pergunta": "Como faço para integrar a plataforma com outras ferramentas que uso no meu negócio?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao discutir sobre integrações com outras ferramentas"
+      ]
+    },
+    {
+      "pergunta": "Qual o procedimento para fazer o onboarding e a implementação da plataforma na minha loja?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Onboarding",
+      "contextos_frequentes": [
+        "Ao falar sobre onboarding e suporte na implementação"
+      ]
+    },
+    {
+      "pergunta": "A plataforma permite criar relatórios mais detalhados das campanhas e vendas?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Ao questionar sobre relatórios de resultados de campanhas"
+      ]
+    },
+    {
+      "pergunta": "Como faço para alterar o e-mail de disparo na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Durante configuração de e-mail para disparo de mensagens"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a integração do WhatsApp API com a plataforma? Preciso comprar um número novo?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao discutir a configuração do WhatsApp API e aquisição de número"
+      ]
+    },
+    {
+      "pergunta": "Como faço para enviar mensagens automáticas para vários clientes ao mesmo tempo?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Na dúvida sobre disparo de mensagens em lista de transmissão"
+      ]
+    },
+    {
+      "pergunta": "A plataforma permite criar campanhas segmentadas por perfil de cliente, como clientes campeões ou inativos?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao falar sobre segmentação de clientes e campanhas específicas"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a automação de fluxo de pós-venda e NPS na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao explicar os fluxos de automação de pós-venda e pesquisa de satisfação"
+      ]
+    },
+    {
+      "pergunta": "É possível integrar a plataforma com outras ferramentas de ERP ou sistemas de gestão?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao discutir integrações com sistemas externos"
+      ]
+    },
+    {
+      "pergunta": "Qual o custo para ativar o WhatsApp API e quais planos estão disponíveis?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao questionar sobre preços e planos do WhatsApp API"
+      ]
+    },
+    {
+      "pergunta": "Quais funcionalidades do painel do vendedor a plataforma oferece?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao falar sobre o painel do vendedor e automações de vendas"
+      ]
+    },
+    {
+      "pergunta": "Como posso criar automações de marketing na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automações de marketing",
+      "contextos_frequentes": [
+        "Ao discutir automações de marketing e campanhas"
+      ]
+    },
+    {
+      "pergunta": "Quais integrações a Zoppy suporta com outras ferramentas de e-commerce e ERP?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Durante discussão sobre integrações com Bling, Nuvem Shopping e Atrey"
+      ]
+    },
+    {
+      "pergunta": "Qual é o preço do plano essencial e o que está incluso?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao falar sobre o plano contratado e custos"
+      ]
+    },
+    {
+      "pergunta": "Como faço para configurar o envio de mensagens por e-mail, WhatsApp e SMS na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao discutir configuração de canais de mensageria"
+      ]
+    },
+    {
+      "pergunta": "A plataforma permite automatizar o fluxo de pós-venda e fidelização?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao falar sobre automações de pós-venda e campanhas de fidelização"
+      ]
+    },
+    {
+      "pergunta": "Como faço para integrar a plataforma Zoppy com o WhatsApp?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Durante tentativa de configurar webhook para mensageria"
+      ]
+    },
+    {
+      "pergunta": "Como faço para configurar automações de marketing na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Durante a tentativa de montar fluxos de automação"
+      ]
+    },
+    {
+      "pergunta": "A Zoppy permite integração com outras ferramentas? Quais são elas?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao discutir integrações disponíveis na plataforma"
+      ]
+    },
+    {
+      "pergunta": "Como é o processo de onboarding e implementação da Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Onboarding",
+      "contextos_frequentes": [
+        "Ao iniciar o uso da plataforma e buscar suporte para implementação"
+      ]
+    },
+    {
+      "pergunta": "É possível personalizar variáveis nas mensagens enviadas pela plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Durante tentativa de inserir variáveis personalizadas nas mensagens de WhatsApp"
+      ]
+    },
+    {
+      "pergunta": "Como subir planilhas de clientes e pedidos na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao falar sobre o processo de upload de dados via planilhas para automações"
+      ]
+    },
+    {
+      "pergunta": "Quais planos e preços a plataforma oferece e qual o custo de cada um?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao discutir sobre planos de coins e possíveis upgrades"
+      ]
+    },
+    {
+      "pergunta": "A plataforma integra com e-commerce e ERP? Como funciona essa integração?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao falar sobre integração de planilhas e sistemas externos"
+      ]
+    },
+    {
+      "pergunta": "Como funciona o onboarding e a implementação da plataforma para novos clientes?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Onboarding",
+      "contextos_frequentes": [
+        "Ao falar sobre o processo de início de uso e suporte inicial"
+      ]
+    },
+    {
+      "pergunta": "Como faço para integrar a plataforma com o Nuvem Shopping?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao falar sobre a integração com o Nuvem Shopping e importação de dados"
+      ]
+    },
+    {
+      "pergunta": "Como faço para configurar o WhatsApp API na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao falar sobre a integração do WhatsApp API e validação do número"
+      ]
+    },
+    {
+      "pergunta": "Como acompanhar o número de disparos realizados na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Durante a explicação sobre o controle de disparos e uso de Coins"
+      ]
+    },
+    {
+      "pergunta": "Quais são os planos e custos para usar a API do WhatsApp na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao discutir custos de disparo, limites diários e planos de Coins"
+      ]
+    },
+    {
+      "pergunta": "Como fazer a integração com o Facebook Business Manager para o WhatsApp?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao validar o acesso ao gerenciador de negócios e configurações do WhatsApp"
+      ]
+    },
+    {
+      "pergunta": "Como configurar o perfil do número de WhatsApp na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao falar sobre a configuração do perfil, foto, nome e descrição do WhatsApp"
+      ]
+    },
+    {
+      "pergunta": "Como faço para alterar o método de cobrança do disparo de WhatsApp para reais?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao discutir métodos de pagamento e cadastro de cartão para cobranças"
+      ]
+    },
+    {
+      "pergunta": "Como acompanhar os relatórios de disparos e resultados na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Ao falar sobre relatórios e dashboards internos da plataforma"
+      ]
+    },
+    {
+      "pergunta": "Qual o procedimento para integrar a SAC com a Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao configurar a integração com a SAC para automações de mensagens"
+      ]
+    },
+    {
+      "pergunta": "Como criar modelos de mensagem na Zoppy para automações de suporte e vendas?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao configurar modelos de mensagens na plataforma"
+      ]
+    },
+    {
+      "pergunta": "Como ativar o fluxo de gift back para todas as compras na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao configurar automação de pós-venda com gift back"
+      ]
+    },
+    {
+      "pergunta": "Como fazer a configuração do WhatsApp API na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao configurar o WhatsApp API para automações"
+      ]
+    },
+    {
+      "pergunta": "Como criar segmentos de clientes para campanhas de marketing na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao criar segmentos para disparo de campanhas"
+      ]
+    },
+    {
+      "pergunta": "Como enviar campanhas de SMS e WhatsApp para segmentos específicos?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao disparar campanhas de marketing em massa"
+      ]
+    },
+    {
+      "pergunta": "Qual o procedimento para adquirir coins pré-pagas na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao entender o sistema de coins e pagamento"
+      ]
+    },
+    {
+      "pergunta": "Como fazer a integração do Bling com a Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao configurar a integração com o sistema de gestão"
+      ]
+    },
+    {
+      "pergunta": "Como configurar automações de pós-venda, NPS e aniversário na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao configurar automações de relacionamento com clientes"
+      ]
+    },
+    {
+      "pergunta": "Como criar campanhas segmentadas para clientes campeões ou inativos?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao montar campanhas específicas por perfil de cliente"
+      ]
+    },
+    {
+      "pergunta": "A moeda do plano é só uma moeda digital ou é dinheiro real que posso usar para pagar os envios?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Durante explicação sobre saldo de moedas e cobrança"
+      ]
+    },
+    {
+      "pergunta": "Como faço para ativar um fluxo de recuperação de clientes inativos na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao solicitar ativação de fluxo de clientes inativos"
+      ]
+    },
+    {
+      "pergunta": "Como segmentar o público para campanhas na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao discutir critérios de segmentação para campanhas"
+      ]
+    },
+    {
+      "pergunta": "Como criar uma automação de pós-venda na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao falar sobre fluxos de automação de pós-venda"
+      ]
+    },
+    {
+      "pergunta": "Como configurar o disparo de mensagens via SMS na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Durante explicação sobre modelos de mensagem e disparo de SMS"
+      ]
+    },
+    {
+      "pergunta": "Como fazer a integração da plataforma com o Nubank Shop?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao falar sobre a integração com a Nubank Shop e clientes importados por planilha"
+      ]
+    },
+    {
+      "pergunta": "Como criar campanhas agendadas na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao explicar o agendamento de campanhas para dias específicos"
+      ]
+    },
+    {
+      "pergunta": "Como acompanhar os relatórios de desempenho das campanhas na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Ao mostrar dashboards e relatórios na plataforma"
+      ]
+    },
+    {
+      "pergunta": "Como configurar variáveis personalizadas nas mensagens de WhatsApp e e-mail?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Durante explicação sobre variáveis e personalização de mensagens"
+      ]
+    },
+    {
+      "pergunta": "A plataforma da Zoppy consegue fazer disparos de e-mail marketing?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao falar sobre campanhas de marketing por e-mail"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a API oficial do WhatsApp na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao explicar a integração com WhatsApp via API oficial"
+      ]
+    },
+    {
+      "pergunta": "Quais são os custos para usar a API oficial do WhatsApp na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao discutir custos de disparo de mensagens via API"
+      ]
+    },
+    {
+      "pergunta": "Como faço a integração do WhatsApp API na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao falar sobre configuração do número e validações"
+      ]
+    },
+    {
+      "pergunta": "A Zoppy consegue integrar com sistemas de gestão de lojas físicas, como a Lynx?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao falar sobre futuras integrações com sistemas de lojas físicas"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a conexão da Zoppy com o sistema de e-commerce de vocês?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao falar sobre conexão com o sistema de vendas online"
+      ]
+    },
+    {
+      "pergunta": "A plataforma da Zoppy oferece relatórios e dashboards de vendas?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Ao discutir funcionalidades de relatórios"
+      ]
+    },
+    {
+      "pergunta": "Como funciona o onboarding e implementação da Zoppy na minha loja?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Onboarding",
+      "contextos_frequentes": [
+        "Ao falar sobre o processo de implementação e treinamento"
+      ]
+    },
+    {
+      "pergunta": "Quais são os passos para validar o e-mail na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao falar sobre validação de e-mail para disparos e testes"
+      ]
+    },
+    {
+      "pergunta": "Como faço para integrar a plataforma com o gerenciador de negócios do Facebook?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Durante explicação sobre integração com o gerenciador de anúncios"
+      ]
+    },
+    {
+      "pergunta": "Como configurar o disparo de campanhas por e-mail, WhatsApp e SMS?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao discutir estratégias de comunicação e campanhas na plataforma"
+      ]
+    },
+    {
+      "pergunta": "Como faço para configurar o número de telefone para o WhatsApp API?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Durante explicação sobre a criação e configuração do número de telefone para API"
+      ]
+    },
+    {
+      "pergunta": "Como funciona o painel do vendedor na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao falar sobre automações de mensageria e tarefas de contato com clientes"
+      ]
+    },
+    {
+      "pergunta": "Como faço para criar e disparar campanhas de automação na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Durante explicação sobre automações de marketing e disparos"
+      ]
+    },
+    {
+      "pergunta": "Como verificar se os dados importados da Tray estão corretos?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Ao validar os dados de faturamento e vendas importados"
+      ]
+    },
+    {
+      "pergunta": "Como criar um segmento do zero na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao explicar a criação de segmentos e filtros de clientes"
+      ]
+    },
+    {
+      "pergunta": "Como editar o texto dos modelos de mensagem de WhatsApp, e-mail ou SMS?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao falar sobre criação e edição de modelos de mensagens"
+      ]
+    },
+    {
+      "pergunta": "Como ativar os botões de ação nas mensagens do WhatsApp?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao discutir sobre botões de ação nas mensagens de WhatsApp"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a configuração de campanhas do zero na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao explicar o passo a passo de criação de campanhas e seleção de público"
+      ]
+    },
+    {
+      "pergunta": "Como fazer o envio manual de mensagens de pós-venda ou carrinho abandonado?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao falar sobre tarefas no painel do vendedor e envio manual de mensagens"
+      ]
+    },
+    {
+      "pergunta": "Como funciona o sistema de coins e o que acontece se eu zerar minhas coins?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao discutir sobre o uso de coins para envios e limites de envio"
+      ]
+    },
+    {
+      "pergunta": "Como visualizar o consumo de coins antes de enviar uma campanha?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao falar sobre o controle de uso de coins na plataforma"
+      ]
+    },
+    {
+      "pergunta": "Como funciona o onboarding e a implementação inicial na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Onboarding",
+      "contextos_frequentes": [
+        "Ao discutir sobre o processo de início de uso e suporte na plataforma"
+      ]
+    },
+    {
+      "pergunta": "Como faço para integrar o WhatsApp API na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Durante tentativa de configuração do WhatsApp API e troca de códigos"
+      ]
+    },
+    {
+      "pergunta": "Como posso excluir ou atualizar contatos ou pedidos duplicados na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Durante discussão sobre pedidos duplicados e integração com o Bling"
+      ]
+    },
+    {
+      "pergunta": "Como faço para gerar relatórios de vendas e faturamento na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Durante análise de diferenças de receita e relatórios de vendas"
+      ]
+    },
+    {
+      "pergunta": "Como faço para configurar campanhas de marketing na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Durante planejamento de disparo de mensagens e campanhas promocionais"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a automação de disparos de mensagens no WhatsApp?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automações",
+      "contextos_frequentes": [
+        "Durante planejamento de fluxo de cashback e disparo de mensagens promocionais"
+      ]
+    },
+    {
+      "pergunta": "Como integrar a plataforma com outras ferramentas, como Bling e Nubank Shopping?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Durante discussão sobre integrações com Bling, Nubank Shopping e outros sistemas"
+      ]
+    },
+    {
+      "pergunta": "Como fazer o onboarding e implementação da plataforma na minha empresa?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Onboarding",
+      "contextos_frequentes": [
+        "Durante explicação do processo de onboarding em três encontros"
+      ]
+    },
+    {
+      "pergunta": "Consigo vincular o vendedor do Tiny com o vendedor na Zoppy para que a venda seja vinculada automaticamente?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao perguntar sobre vinculação de vendedores entre Tiny e Zoppy"
+      ]
+    },
+    {
+      "pergunta": "É possível criar um cupom individual, um cupom solto, sem ser através de um pedido?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao questionar sobre criação de cupons manuais e automações de cupom"
+      ]
+    },
+    {
+      "pergunta": "Tem como criar um fluxo de pós-venda diferente para clientes do site, que ainda não receberam o pedido?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Fluxos|Automação",
+      "contextos_frequentes": [
+        "Ao solicitar uma automação diferenciada para clientes do site"
+      ]
+    },
+    {
+      "pergunta": "É possível criar um segmento de giftback ativo e disparar campanhas específicas para esses clientes?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Segmentação|Campanhas",
+      "contextos_frequentes": [
+        "Ao falar sobre segmentação de giftback e campanhas relacionadas"
+      ]
+    },
+    {
+      "pergunta": "Como criar um fluxo de aniversário que envie mensagens diferentes dependendo da origem do pedido (loja física ou site)?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Fluxos|Automação",
+      "contextos_frequentes": [
+        "Ao solicitar automação diferenciada para pedidos de loja física e site"
+      ]
+    },
+    {
+      "pergunta": "Como separar fluxos de pós-venda para clientes de diferentes lojas ou segmentos?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Fluxos|Automação",
+      "contextos_frequentes": [
+        "Ao perguntar sobre segmentação de fluxos de pós-venda por loja"
+      ]
+    },
+    {
+      "pergunta": "Como criar um segmento baseado na matriz de clientes para enviar campanhas específicas?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Segmentação",
+      "contextos_frequentes": [
+        "Ao falar sobre estratégias de segmentação usando a matriz de clientes"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a aprovação de mensagens automáticas na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao criar modelos de mensagens automáticas e verificar aprovação"
+      ]
+    },
+    {
+      "pergunta": "Como faço para integrar a plataforma com o meu domínio de e-mail?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao falar sobre mudança de domínio e integrações de e-mail"
+      ]
+    },
+    {
+      "pergunta": "A plataforma permite criar campanhas segmentadas por produto ou última compra?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM|Marketing",
+      "contextos_frequentes": [
+        "Ao criar segmentos específicos para campanhas de reposição ou reativação"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a automação de fluxo de carrinho abandonado?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao explicar o fluxo de recuperação de carrinho abandonado"
+      ]
+    },
+    {
+      "pergunta": "Qual o custo para disparar mensagens via WhatsApp API e SMS?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao discutir custos de disparo de mensagens e coins necessárias"
+      ]
+    },
+    {
+      "pergunta": "Como faço para criar e personalizar modelos de e-mail na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao explicar a criação de e-mails com variáveis e arrastar e soltar"
+      ]
+    },
+    {
+      "pergunta": "A plataforma permite integrar com outras ferramentas de marketing ou vendas?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao falar sobre integrações e possíveis conexões com sistemas externos"
+      ]
+    },
+    {
+      "pergunta": "Como configurar automações para clientes inativos ou que não compram há muito tempo?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao explicar fluxos de recuperação de clientes inativos"
+      ]
+    },
+    {
+      "pergunta": "Qual a diferença entre o WhatsApp API e o WhatsApp normal na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao explicar sobre o funcionamento do WhatsApp API e suas vantagens"
+      ]
+    },
+    {
+      "pergunta": "Como faço para configurar o e-mail na plataforma, já que meu e-mail é Gmail e deu erro?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao tentar configurar o e-mail e receber erro"
+      ]
+    },
+    {
+      "pergunta": "Como criar e editar os modelos de mensagem de automação, como o de pós-venda ou aniversário?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao falar sobre os fluxos automáticos e modelos de mensagem"
+      ]
+    },
+    {
+      "pergunta": "Como personalizar os modelos de e-mail na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao explicar sobre a edição de modelos de e-mail e uso de templates"
+      ]
+    },
+    {
+      "pergunta": "Como faço para criar segmentos de clientes para campanhas de marketing?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao falar sobre a criação de segmentos para campanhas pontuais"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a integração com o Bling e a IAMP na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao explicar sobre as integrações e como evitar duplicidade de dados"
+      ]
+    },
+    {
+      "pergunta": "Como configurar o fluxo de recuperação de carrinho abandonado?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao falar sobre automações de recuperação de vendas perdidas"
+      ]
+    },
+    {
+      "pergunta": "Como editar os prazos dos fluxos automáticos, como o pós-venda ou cashback?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao explicar como ajustar os tempos de envio dos fluxos automáticos"
+      ]
+    },
+    {
+      "pergunta": "Como verificar o tempo de recompra dos meus clientes na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Ao questionar sobre dados de recompra e frequência de compra"
+      ]
+    },
+    {
+      "pergunta": "Como fazer a segmentação de clientes com base no status do pedido, como aguardando pagamento ou cancelado?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao falar sobre o mapeamento de status de pedidos na plataforma"
+      ]
+    },
+    {
+      "pergunta": "A plataforma permite integrar com outras ferramentas de disparo de mensagens, como webhook?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao falar sobre canais de comunicação e integrações"
+      ]
+    },
+    {
+      "pergunta": "Como faço para validar meu e-mail na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao discutir configuração de e-mail marketing e validação de contato"
+      ]
+    },
+    {
+      "pergunta": "Quais são os planos e preços disponíveis para a Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao falar sobre preços e planos"
+      ]
+    },
+    {
+      "pergunta": "A plataforma oferece relatórios e dashboards para acompanhar o desempenho das campanhas?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Ao falar sobre relatórios e acompanhamento de resultados"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a automação de mensagens de pós-venda e fidelização na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao discutir automações de marketing e pós-venda"
+      ]
+    },
+    {
+      "pergunta": "É possível criar campanhas pontuais de comunicação, como lançamentos ou promoções, na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao falar sobre campanhas e segmentação de público"
+      ]
+    },
+    {
+      "pergunta": "Como faço para integrar a Zoppy com o meu sistema de e-commerce?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao discutir integrações com plataformas de vendas e checkout"
+      ]
+    },
+    {
+      "pergunta": "A plataforma ajuda a criar automações de mensagens para pós-venda?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação de mensageria",
+      "contextos_frequentes": [
+        "Durante explicação sobre automações de pós-venda e fluxo de mensagens"
+      ]
+    },
+    {
+      "pergunta": "Como personalizar os modelos de mensagem para refletir o tom da minha marca?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao revisar modelos de mensagens padrão e personalizar para a marca"
+      ]
+    },
+    {
+      "pergunta": "É possível criar campanhas de comunicação segmentadas por localização ou produto?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao falar sobre estratégias de comunicação segmentada por loja, produto ou comportamento"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a integração da Zoppy com o sistema de e-commerce Bling?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao discutir a integração com o Bling e puxada de dados de pedidos e clientes"
+      ]
+    },
+    {
+      "pergunta": "A plataforma consegue puxar o histórico de pedidos de até quantos anos?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao falar sobre a base de dados de clientes e integração com sistemas antigos"
+      ]
+    },
+    {
+      "pergunta": "Como faço para configurar o envio automático de mensagens de agradecimento após a compra?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação de mensageria",
+      "contextos_frequentes": [
+        "Ao explicar a criação de fluxo de pós-venda e mensagens automáticas"
+      ]
+    },
+    {
+      "pergunta": "É possível editar o nome da vendedora nas mensagens automáticas?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao falar sobre personalização de templates de mensagens e variáveis"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a automação de envio de gift back e quais parâmetros podem ser ajustados?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação de marketing",
+      "contextos_frequentes": [
+        "Ao explicar o fluxo de gift back, porcentagem, validade e condições"
+      ]
+    },
+    {
+      "pergunta": "A plataforma permite acompanhar o status das tarefas de vendas e pós-venda em tempo real?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Ao falar sobre painel de tarefas e acompanhamento de atividades"
+      ]
+    },
+    {
+      "pergunta": "Como faço para integrar a Zoppy com o sistema de loja integrada?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao discutir a conexão com a loja integrada e API"
+      ]
+    },
+    {
+      "pergunta": "A plataforma consegue enviar mensagens por SMS, WhatsApp e e-mail?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao falar sobre canais de comunicação disponíveis na plataforma"
+      ]
+    },
+    {
+      "pergunta": "Qual o custo e os planos disponíveis para usar a Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao solicitar informações sobre preços e planos"
+      ]
+    },
+    {
+      "pergunta": "A plataforma oferece suporte na configuração inicial e onboarding?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Onboarding",
+      "contextos_frequentes": [
+        "Ao perguntar sobre suporte na implementação e treinamento"
+      ]
+    },
+    {
+      "pergunta": "Eu posso baixar, editar ou subir esse design de e-mail por HTML na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao perguntar sobre customização de design de e-mails"
+      ]
+    },
+    {
+      "pergunta": "Como faço para criar um fluxo de automação para leads frios que ainda não estão na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao discutir estratégias de leads frios e automações"
+      ]
+    },
+    {
+      "pergunta": "Como eu posso integrar a plataforma com outras ferramentas que já uso?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao falar sobre integrações com outras ferramentas"
+      ]
+    },
+    {
+      "pergunta": "Como funciona o onboarding e a implementação da plataforma na minha loja?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Onboarding",
+      "contextos_frequentes": [
+        "Ao perguntar sobre suporte na implementação"
+      ]
+    },
+    {
+      "pergunta": "Como posso criar e gerenciar campanhas de marketing na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao falar sobre criação de campanhas"
+      ]
+    },
+    {
+      "pergunta": "Como posso gerar relatórios e dashboards para acompanhar meus resultados?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Ao discutir relatórios e análise de resultados"
+      ]
+    },
+    {
+      "pergunta": "Posso criar segmentos específicos de clientes, como clientes que compraram há mais de três meses?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao falar sobre segmentação de clientes"
+      ]
+    },
+    {
+      "pergunta": "Preciso ter a integração do WhatsApp API para criar mensagens ou posso fazer sem ela?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao perguntar sobre ativação de fluxo de WhatsApp sem integração"
+      ]
+    },
+    {
+      "pergunta": "Como faço para ativar o fluxo de giftback e ele começar a rodar?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao configurar fluxo de automação de giftback"
+      ]
+    },
+    {
+      "pergunta": "Posso substituir o envio de WhatsApp por SMS na automação?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao discutir troca de canais de mensageria na automação"
+      ]
+    },
+    {
+      "pergunta": "Como criar modelos de mensagens para WhatsApp, e-mail e SMS?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao configurar modelos de mensagens para automações"
+      ]
+    },
+    {
+      "pergunta": "Como faço para ativar o fluxo de pós-venda pelo WhatsApp ou e-mail?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao configurar fluxo de pós-venda"
+      ]
+    },
+    {
+      "pergunta": "É possível fazer campanhas pontuais usando segmentos ou planilhas na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao criar campanhas de disparo pontual"
+      ]
+    },
+    {
+      "pergunta": "Como posso criar segmentos com base em perfil RFM ou valor médio de compra?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Segmentação",
+      "contextos_frequentes": [
+        "Ao segmentar clientes para campanhas"
+      ]
+    },
+    {
+      "pergunta": "Como verificar o status de aprovação ou reprovação de modelos de mensagem no WhatsApp?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao criar modelos de mensagem para WhatsApp"
+      ]
+    },
+    {
+      "pergunta": "Como faço para separar os pedidos entre Tiny e e-commerce na matriz RFM?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao analisar dados de vendas integrados"
+      ]
+    },
+    {
+      "pergunta": "A mensagem enviada pelo e-mail na plataforma será de marketing mesmo? Que vai chegar exatamente assim para o cliente?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao configurar modelos de mensagem de e-mail na plataforma"
+      ]
+    },
+    {
+      "pergunta": "Se o cliente responder, vai para o meu e-mail? Vai?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao configurar o envio de mensagens de e-mail na plataforma"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a integração do Active com a plataforma? Preciso integrar o Active também?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao discutir a integração do Active com a plataforma"
+      ]
+    },
+    {
+      "pergunta": "A plataforma de e-mail é o Active, posso deixar tudo num lugar só?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao falar sobre centralizar as ferramentas de comunicação"
+      ]
+    },
+    {
+      "pergunta": "Qual o volume de disparos que é considerado grande e que pode queimar o celular na API oficial do WhatsApp?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao discutir limites de disparo de mensagens via API oficial"
+      ]
+    },
+    {
+      "pergunta": "Tem como fazer disparos automatizados pelo WhatsApp API ou preciso acionar manualmente?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao configurar campanhas de WhatsApp na plataforma"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a integração do sistema de pedidos do site com a plataforma? É possível subir por planilha até a integração ficar pronta?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao falar sobre importação de pedidos e integração com o sistema do site"
+      ]
+    },
+    {
+      "pergunta": "Quais dados principais preciso extrair da Lynx para subir na plataforma? Data do pedido, nome, telefone, valor?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Dados e Relatórios",
+      "contextos_frequentes": [
+        "Ao preparar a planilha de clientes e pedidos para upload"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a integração do sistema de pedidos da Lynx com a plataforma? Preciso fazer atualização manual ou ela é automática?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao discutir a sincronização de dados entre Lynx e a plataforma"
+      ]
+    },
+    {
+      "pergunta": "Qual o plano de preços da plataforma e o que está incluso no plano essencial de R$ 6,97 por mês?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao consultar planos e custos da plataforma"
+      ]
+    },
+    {
+      "pergunta": "Qual é o formato de arquivo necessário para importar listas de clientes na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao tentar importar listas de clientes para campanhas"
+      ]
+    },
+    {
+      "pergunta": "Como faço para subir pedidos manualmente na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao tentar subir pedidos através de planilhas"
+      ]
+    },
+    {
+      "pergunta": "Como criar uma campanha do zero na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Durante configuração de campanhas de marketing"
+      ]
+    },
+    {
+      "pergunta": "Como configurar o envio de mensagens via WhatsApp, email e SMS na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao preparar campanhas de mensageria"
+      ]
+    },
+    {
+      "pergunta": "É possível automatizar o envio de mensagens de aniversário por WhatsApp?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação de mensageria",
+      "contextos_frequentes": [
+        "Ao falar sobre fluxo de aniversário e automação de mensagens"
+      ]
+    },
+    {
+      "pergunta": "Como criar uma campanha de lançamento por e-mail na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing e campanhas",
+      "contextos_frequentes": [
+        "Ao explicar o processo de criação de campanhas e modelos de mensagem"
+      ]
+    },
+    {
+      "pergunta": "Posso criar modelos diferentes de mensagem para WhatsApp, e-mail e SMS?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing e campanhas",
+      "contextos_frequentes": [
+        "Ao falar sobre modelos de mensagens para diferentes canais de envio"
+      ]
+    },
+    {
+      "pergunta": "Como fazer a segmentação de clientes por localização ou características na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM|Marketing",
+      "contextos_frequentes": [
+        "Ao explicar a criação de segmentos e filtros de público"
+      ]
+    },
+    {
+      "pergunta": "Qual o custo para enviar mensagens pelo WhatsApp API na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao discutir custos de envio de mensagens e uso do WhatsApp API"
+      ]
+    },
+    {
+      "pergunta": "É possível integrar a plataforma com o e-commerce Bling e Nuvem Shop?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao falar sobre integrações com outras ferramentas"
+      ]
+    },
+    {
+      "pergunta": "Posso enviar mensagens de pós-venda por WhatsApp sem usar o API oficial?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao discutir o envio manual de mensagens pelo WhatsApp sem API"
+      ]
+    },
+    {
+      "pergunta": "Como funciona o relatório de avaliação de clientes (NPS) na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Ao falar sobre relatórios e acompanhamento de satisfação do cliente"
+      ]
+    },
+    {
+      "pergunta": "Qual o plano mais indicado para usar automações de pós-venda e campanhas?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao discutir planos e funcionalidades disponíveis na plataforma"
+      ]
+    },
+    {
+      "pergunta": "Como fazer a integração do SMS na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Durante a conversa sobre configuração de canais de comunicação, especificamente sobre SMS"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a automação de mensagens pelo painel do vendedor?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao discutir o painel de tarefas para envio manual de mensagens pelo WhatsApp"
+      ]
+    },
+    {
+      "pergunta": "É possível enviar mensagens automáticas de NPS, aniversário ou pós-venda?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao falar sobre automações de mensagens e tarefas no painel"
+      ]
+    },
+    {
+      "pergunta": "Como configurar o envio de campanhas em massa pelo painel?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao explicar o disparo de campanhas pontuais e automáticas"
+      ]
+    },
+    {
+      "pergunta": "Como fazer a integração do WhatsApp com a plataforma para envios automáticos?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao discutir a API do WhatsApp e configurações de envio automático"
+      ]
+    },
+    {
+      "pergunta": "Como alterar o nome que aparece nos e-mails enviados pela plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao falar sobre personalização do remetente de e-mails"
+      ]
+    },
+    {
+      "pergunta": "Como funciona o painel de vendas e tarefas para vendedoras?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao explicar o painel de tarefas para envio de mensagens por vendedoras"
+      ]
+    },
+    {
+      "pergunta": "A plataforma permite criar e editar modelos de mensagens de e-mail e WhatsApp?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao falar sobre criação e edição de modelos de mensagens"
+      ]
+    },
+    {
+      "pergunta": "Como faço a integração do Webhook para disparar mensagens pelo WhatsApp?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao discutir sobre automações com Webhook e integração com WhatsApp"
+      ]
+    },
+    {
+      "pergunta": "Como configurar o envio de mensagens automáticas de pós-venda pelo painel do vendedor?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao falar sobre fluxo de pós-venda e painel do vendedor"
+      ]
+    },
+    {
+      "pergunta": "É possível criar tarefas automáticas para acompanhamento de pedidos ou clientes?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao discutir sobre tarefas e automações de acompanhamento"
+      ]
+    },
+    {
+      "pergunta": "Como faço para integrar a plataforma com o sistema de e-mail que utilizo?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao falar sobre integração de e-mail e automações"
+      ]
+    },
+    {
+      "pergunta": "Quais são os planos e custos para ter acesso ao gestor de contas na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao discutir sobre planos, custos e gestão de contas"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a resincronização dos dados de vendas do sistema externo na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Ao falar sobre atualização de dados e sincronização"
+      ]
+    },
+    {
+      "pergunta": "Como configurar campanhas de marketing e automações de mensagens na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao falar sobre campanhas de marketing e automações"
+      ]
+    },
+    {
+      "pergunta": "Como criar uma campanha no painel do vendedor na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM|Campanhas",
+      "contextos_frequentes": [
+        "Durante explicação sobre criação de campanhas e uso do painel do vendedor"
+      ]
+    },
+    {
+      "pergunta": "Como criar e editar mensagens personalizadas com variáveis na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Durante explicação sobre criação de modelos de mensagem e uso de variáveis"
+      ]
+    },
+    {
+      "pergunta": "Como criar segmentos de clientes na plataforma para campanhas específicas?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM|Segmentos",
+      "contextos_frequentes": [
+        "Ao falar sobre criação de segmentos e filtros de clientes"
+      ]
+    },
+    {
+      "pergunta": "Como agendar disparos de campanhas na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Campanhas|Configuração",
+      "contextos_frequentes": [
+        "Durante explicação sobre agendamento de campanhas e disparos"
+      ]
+    },
+    {
+      "pergunta": "Como acompanhar os relatórios de resultados das campanhas na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Ao mostrar a tela de relatórios e métricas de campanhas"
+      ]
+    },
+    {
+      "pergunta": "Como fazer automações de fluxo de mensagens na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação|Mensageria",
+      "contextos_frequentes": [
+        "Durante explicação sobre fluxos de automação e gatilhos"
+      ]
+    },
+    {
+      "pergunta": "Como conectar a plataforma com outras ferramentas, como o Bling?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao falar sobre integrações e conexão com sistemas externos"
+      ]
+    },
+    {
+      "pergunta": "Como posso verificar se o cliente recebeu a mensagem enviada pelo Gift Cash?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Dúvida sobre o envio e confirmação de mensagens de campanhas pelo WhatsApp"
+      ]
+    },
+    {
+      "pergunta": "Como fazer a configuração do WhatsApp para que ele funcione corretamente na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Dúvida sobre a integração do WhatsApp na plataforma e problemas na configuração"
+      ]
+    },
+    {
+      "pergunta": "Como criar uma automação de carrinho abandonado com WhatsApp na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Desejo de configurar fluxo de carrinho abandonado com WhatsApp"
+      ]
+    },
+    {
+      "pergunta": "Como editar os modelos de mensagens de feedback para aprovação pela Meta?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao criar ou editar modelos de mensagens de feedback no WhatsApp API"
+      ]
+    },
+    {
+      "pergunta": "Como verificar se o cliente recebeu a mensagem de feedback enviada por e-mail ou WhatsApp?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Dúvida sobre confirmação de recebimento de mensagens de feedback"
+      ]
+    },
+    {
+      "pergunta": "Como fazer a integração do WhatsApp API com a plataforma e garantir que as mensagens sejam enviadas corretamente?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Problemas na configuração do WhatsApp API e dúvidas sobre a integração"
+      ]
+    },
+    {
+      "pergunta": "Qual o procedimento para ativar o fluxo de recuperação de clientes inativos na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Configuração do fluxo de clientes inativos para envio de campanhas automáticas"
+      ]
+    },
+    {
+      "pergunta": "Como posso criar uma campanha de reengajamento para clientes que não compram há mais de 90 dias?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Desejo de configurar campanha de reengajamento na plataforma"
+      ]
+    },
+    {
+      "pergunta": "Qual o custo para enviar mensagens pelo WhatsApp na plataforma e como funciona a cobrança?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Dúvida sobre preços e custos do envio de mensagens via WhatsApp API"
+      ]
+    },
+    {
+      "pergunta": "Qual a diferença entre os planos e preços da Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao buscar informações sobre custos e planos disponíveis"
+      ]
+    },
+    {
+      "pergunta": "Como faço a integração da plataforma com outras ferramentas que usamos?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao discutir integrações com sistemas externos"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a configuração de automações de marketing na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao planejar automações de pós-venda e campanhas"
+      ]
+    },
+    {
+      "pergunta": "Como ativar e configurar os fluxos automáticos de pós-venda na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Durante a implementação de automações de relacionamento com clientes"
+      ]
+    },
+    {
+      "pergunta": "Como faço a configuração de envio de mensagens via email, WhatsApp e SMS na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao configurar canais de comunicação automatizada"
+      ]
+    },
+    {
+      "pergunta": "A plataforma permite disparar mensagens de WhatsApp somente em horário comercial?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao perguntar sobre disparos de mensagens em horários específicos"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a aprovação de modelos de mensagem de WhatsApp na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao criar uma mensagem de WhatsApp e verificar o status de análise"
+      ]
+    },
+    {
+      "pergunta": "É possível criar automações de WhatsApp do zero na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao montar um fluxo de automação de WhatsApp e verificar a criação de modelos"
+      ]
+    },
+    {
+      "pergunta": "Como faço para integrar a loja integrada com a Zoppy para fluxo de carrinho abandonado?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao falar sobre a ausência de dados de carrinho abandonado na loja integrada"
+      ]
+    },
+    {
+      "pergunta": "Qual o custo de envio de mensagens via WhatsApp na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao discutir custos de disparo de mensagens de WhatsApp"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a personalização de variáveis em mensagens de WhatsApp?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao criar uma mensagem de WhatsApp com variáveis e dúvidas sobre formatação"
+      ]
+    },
+    {
+      "pergunta": "Como faço para integrar a Nuvem Shopping na plataforma sem perder os dados da Trey?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Durante a conversa sobre migração da loja e integração de plataformas"
+      ]
+    },
+    {
+      "pergunta": "Como posso resolver a lentidão na plataforma ao carregar as telas?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Performance",
+      "contextos_frequentes": [
+        "Ao relatar problemas de desempenho na plataforma durante o uso"
+      ]
+    },
+    {
+      "pergunta": "Por que estou recebendo erro na API do WhatsApp ao responder clientes?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao tentar responder clientes pelo WhatsApp e ocorrer erro na API"
+      ]
+    },
+    {
+      "pergunta": "Como configurar o disparo de campanhas pelo WhatsApp na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao falar sobre disparo de campanhas e automações de mensageria"
+      ]
+    },
+    {
+      "pergunta": "Qual o procedimento para subir uma base de clientes antiga na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao discutir a migração de clientes antigos via planilha"
+      ]
+    },
+    {
+      "pergunta": "Como funciona o limite de mensagens no WhatsApp API e como posso acompanhar esse limite?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao explicar o limite de mensagens e o crescimento do limite no WhatsApp"
+      ]
+    },
+    {
+      "pergunta": "Como faço para enviar mensagens manualmente pelo painel do vendedor?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao explicar o envio de mensagens pelo painel do vendedor"
+      ]
+    },
+    {
+      "pergunta": "Posso criar modelos de mensagens personalizados na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao falar sobre modelos de mensagens e personalização"
+      ]
+    },
+    {
+      "pergunta": "Como faço para subir uma planilha de clientes na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao explicar o upload de planilhas de clientes"
+      ]
+    },
+    {
+      "pergunta": "Qual o procedimento para ativar ou desativar fluxos de automação, como o de pós-venda ou aniversário?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao falar sobre ativação/desativação de fluxos de automação"
+      ]
+    },
+    {
+      "pergunta": "Como faço para cadastrar um cliente na plataforma manualmente?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao explicar o cadastro de clientes na área do cliente"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a integração do sistema com o WhatsApp Web?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao explicar o uso do WhatsApp Web para envio de mensagens"
+      ]
+    },
+    {
+      "pergunta": "Posso usar o WhatsApp do meu telefone para enviar mensagens pelo painel do vendedor?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao falar sobre o uso do WhatsApp já existente na plataforma"
+      ]
+    },
+    {
+      "pergunta": "Como faço para configurar o fluxo de automação de pós-venda sem delay de tempo?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao explicar a edição do fluxo de pós-venda para remover delays"
+      ]
+    },
+    {
+      "pergunta": "Posso criar mensagens de automação diferentes para cada cliente?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao falar sobre modelos de mensagens e personalização"
+      ]
+    },
+    {
+      "pergunta": "A plataforma permite criar fluxos de mensagens automáticas baseadas no comportamento do cliente?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação de mensageria",
+      "contextos_frequentes": [
+        "Ao discutir automações de comunicação e fluxo de mensagens"
+      ]
+    },
+    {
+      "pergunta": "Como faço para integrar minha loja virtual ao Zoppy para evitar duplicidade de pedidos?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao falar sobre integração com e-commerce e controle de pedidos"
+      ]
+    },
+    {
+      "pergunta": "Quais são os planos e preços disponíveis para a Zoppy CRM?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao discutir custos, planos e possibilidades de uso"
+      ]
+    },
+    {
+      "pergunta": "A plataforma oferece relatórios e dashboards para análise de campanhas e vendas?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Durante explicação sobre relatórios e dashboards"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a configuração de automações de disparo de mensagens via WhatsApp API?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação de mensageria",
+      "contextos_frequentes": [
+        "Ao falar sobre automações e disparos em massa pelo API"
+      ]
+    },
+    {
+      "pergunta": "É possível criar segmentos de clientes com base em categorias de produtos comprados?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM|Segmentação",
+      "contextos_frequentes": [
+        "Ao discutir segmentação por produto e criação de campanhas específicas"
+      ]
+    },
+    {
+      "pergunta": "Como faço para configurar o envio de campanhas de marketing para diferentes públicos?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao falar sobre criação e disparo de campanhas segmentadas"
+      ]
+    },
+    {
+      "pergunta": "A plataforma permite importar contatos de planilhas externas para campanhas?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao discutir importação de contatos e disparo de campanhas"
+      ]
+    },
+    {
+      "pergunta": "Qual o procedimento para o onboarding e implementação da plataforma na minha loja?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Onboarding",
+      "contextos_frequentes": [
+        "Ao falar sobre suporte, onboarding e implementação"
+      ]
+    },
+    {
+      "pergunta": "Os modelos de mensagem, eu posso já começar usando eles?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao perguntar sobre o uso imediato dos modelos de mensagem prontos"
+      ]
+    },
+    {
+      "pergunta": "Onde que eu posso fazer isso? Ativar o fluxo de forma retroativa?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM|Automação",
+      "contextos_frequentes": [
+        "Ao questionar sobre ativação retroativa de fluxos de automação"
+      ]
+    },
+    {
+      "pergunta": "Como que funciona o cupom de giftback, ele vai ser gerado automaticamente?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM|Automação",
+      "contextos_frequentes": [
+        "Ao questionar sobre a geração automática do cupom de giftback"
+      ]
+    },
+    {
+      "pergunta": "Na verdade, assim... Essa parte de colocar o WhatsApp o meu, como que eu faria daí?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao perguntar sobre como configurar o WhatsApp no perfil da loja"
+      ]
+    },
+    {
+      "pergunta": "A integração com o Tiny é para sincronizar pedidos ou clientes?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Durante explicação sobre integração com o Tiny e fluxo de pedidos"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a integração nativa com o WhatsApp na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao discutir sobre API oficial, webhook e integração com WhatsApp"
+      ]
+    },
+    {
+      "pergunta": "Como faço para criar automações de cashback e como elas são enviadas aos clientes?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao falar sobre automações de cashback via SMS e WhatsApp"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a configuração de disparos de mensagens de carrinho abandonado?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao discutir sobre automações de carrinho abandonado e eficiência"
+      ]
+    },
+    {
+      "pergunta": "Como posso criar segmentos de clientes com base na matriz RFM ou comportamento de compra?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao explicar sobre criação de segmentos e campanhas direcionadas"
+      ]
+    },
+    {
+      "pergunta": "A plataforma oferece alguma funcionalidade de pop-up para informar clientes sobre cashback ou promoções?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao discutir sobre comunicação visual no site e novidades de pop-up builder"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a integração com o e-commerce da Nuvem Shopping e quais dados são sincronizados?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Durante explicação sobre integração com o e-commerce e fluxo de pedidos"
+      ]
+    },
+    {
+      "pergunta": "Como posso acompanhar o status de disparos de mensagens e relatórios de sucesso?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Ao falar sobre disparos de mensagens, coins e relatórios"
+      ]
+    },
+    {
+      "pergunta": "Qual o procedimento para criar campanhas de mensagens para clientes e não clientes?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao explicar sobre campanhas e distribuição de mensagens"
+      ]
+    },
+    {
+      "pergunta": "Como faço para personalizar os modelos de mensagem de e-mail na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao buscar informações sobre personalização de campanhas de e-mail"
+      ]
+    },
+    {
+      "pergunta": "Qual o procedimento para integrar a plataforma com outras ferramentas que usamos?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao discutir integrações com sistemas externos"
+      ]
+    },
+    {
+      "pergunta": "Quais são os planos e custos disponíveis para a Zoppy CRM?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao questionar sobre preços e planos"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a configuração de envio de mensagens por e-mail, WhatsApp e SMS?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao entender a configuração de canais de mensageria"
+      ]
+    },
+    {
+      "pergunta": "É possível consultar quanto cada cliente tem de cashback disponível na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Ao querer verificar saldo de cashback dos clientes"
+      ]
+    },
+    {
+      "pergunta": "Como faço para criar e gerenciar campanhas de contato esporádico na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao planejar campanhas de marketing pontuais"
+      ]
+    },
+    {
+      "pergunta": "Como posso editar os modelos de mensagem de campanhas na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao personalizar mensagens de campanhas de marketing"
+      ]
+    },
+    {
+      "pergunta": "Qual o procedimento para subir planilhas de pedidos e produtos antigos na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao importar dados históricos de clientes e pedidos"
+      ]
+    },
+    {
+      "pergunta": "A integração com o sistema Tiny pode ser feita agora? Como funciona o processo?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao discutir a configuração da integração com o sistema Tiny"
+      ]
+    },
+    {
+      "pergunta": "Como faço para puxar o histórico de clientes já existentes na minha plataforma para a Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao falar sobre a importação de dados históricos de clientes"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a configuração de automações de giftback na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao explicar a automação de giftback e seus parâmetros"
+      ]
+    },
+    {
+      "pergunta": "Como criar campanhas segmentadas por comportamento ou perfil de cliente na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao falar sobre segmentação de campanhas e criação de públicos"
+      ]
+    },
+    {
+      "pergunta": "Qual o procedimento para agendar envios de campanhas por e-mail, WhatsApp ou SMS na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao explicar o agendamento de campanhas"
+      ]
+    },
+    {
+      "pergunta": "Como faço para acompanhar as tarefas e o desempenho das vendedoras na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao falar sobre o painel de tarefas e acompanhamento de vendas"
+      ]
+    },
+    {
+      "pergunta": "Como posso gerar relatórios de desempenho de campanhas e automações na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Ao discutir a geração de relatórios e métricas"
+      ]
+    },
+    {
+      "pergunta": "Quais são os planos e custos disponíveis para a plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao solicitar informações sobre preços e planos"
+      ]
+    },
+    {
+      "pergunta": "Como faço para personalizar as mensagens de giftback e campanhas na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao falar sobre a personalização de templates e mensagens"
+      ]
+    },
+    {
+      "pergunta": "É possível criar uma campanha única com múltiplos disparos agendados para diferentes segmentos na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Durante discussão sobre automação de campanhas e visualização de disparos"
+      ]
+    },
+    {
+      "pergunta": "Quando a visualização de campanhas com múltiplos disparos será disponibilizada na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Durante conversa sobre melhorias e funcionalidades em desenvolvimento"
+      ]
+    },
+    {
+      "pergunta": "Como posso fazer uma campanha que inclua diferentes canais, como e-mail e WhatsApp, ao mesmo tempo na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Durante discussão sobre integração de canais em campanhas"
+      ]
+    },
+    {
+      "pergunta": "Existe uma forma de visualizar o relatório de fluxos de automação na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Durante conversa sobre relatórios de automações"
+      ]
+    },
+    {
+      "pergunta": "Como posso melhorar a entregabilidade dos meus e-mails na plataforma, evitando que eles caiam na caixa de spam?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Durante discussão sobre problemas de spam e autenticação de e-mails"
+      ]
+    },
+    {
+      "pergunta": "A plataforma permite a geração de chaves de autenticação DNS para melhorar a entrega de e-mails?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Durante conversa sobre autenticação de e-mails e melhorias de entregabilidade"
+      ]
+    },
+    {
+      "pergunta": "Qual é o valor da mensalidade do WhatsApp API e como funciona a cobrança?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao discutir sobre disparo de mensagens em massa pelo WhatsApp"
+      ]
+    },
+    {
+      "pergunta": "A plataforma permite disparar campanhas para diferentes lojas físicas separadamente?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao falar sobre segmentação por loja e disparo de campanhas específicas"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a integração da Zoppy com outras ferramentas, como o sistema de PDV ou ERP?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao discutir sobre importação de dados de clientes e vendas, e integração com sistemas existentes"
+      ]
+    },
+    {
+      "pergunta": "Como é feito o onboarding e a implementação da plataforma na minha empresa?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Onboarding",
+      "contextos_frequentes": [
+        "Ao discutir sobre treinamento, suporte, configuração inicial e suporte ao usuário"
+      ]
+    },
+    {
+      "pergunta": "A plataforma permite criar automações de mensagens para clientes que não finalizaram a compra?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automações",
+      "contextos_frequentes": [
+        "Ao falar sobre automações de fluxo de pós-venda e campanhas de reativação"
+      ]
+    },
+    {
+      "pergunta": "É possível criar segmentos específicos por praça ou loja dentro da plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao discutir sobre segmentação por loja física e disparo de campanhas direcionadas"
+      ]
+    },
+    {
+      "pergunta": "A plataforma oferece suporte para diferentes canais de comunicação além do WhatsApp, como e-mail e SMS?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao falar sobre canais de disparo de campanhas e mensagens"
+      ]
+    },
+    {
+      "pergunta": "A plataforma permite criar uma loja virtual separada para vendas digitais?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Discussão sobre separação de vendas físicas e digitais"
+      ]
+    },
+    {
+      "pergunta": "Como faço para configurar o disparo de mensagens automáticas pelo WhatsApp API?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao falar sobre automações de mensageria e API do WhatsApp"
+      ]
+    },
+    {
+      "pergunta": "Qual o custo por disparo via API do WhatsApp?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao discutir custos de disparo de mensagens pelo API"
+      ]
+    },
+    {
+      "pergunta": "Como faço para integrar o WhatsApp API com a plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Durante explicação sobre configuração do WhatsApp API"
+      ]
+    },
+    {
+      "pergunta": "Quais integrações a plataforma oferece com outras ferramentas de marketing ou vendas?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao falar sobre integrações com sistemas externos"
+      ]
+    },
+    {
+      "pergunta": "Como criar e gerenciar relatórios e dashboards na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Durante demonstração de relatórios e dashboards"
+      ]
+    },
+    {
+      "pergunta": "É possível separar as vendas físicas das digitais no sistema para análise de indicadores?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Ao falar sobre segmentação de vendas e relatórios"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a automação de mensagens de aniversário e qual a personalização disponível?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao discutir automações de marketing para datas especiais"
+      ]
+    },
+    {
+      "pergunta": "A plataforma permite fazer disparos manuais de mensagens pelo painel do vendedor?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao discutir envio manual de mensagens sem API"
+      ]
+    },
+    {
+      "pergunta": "Como posso criar uma campanha de disparo para clientes do WhatsApp que já compraram?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao falar sobre duplicar automações e subir base de clientes do WhatsApp"
+      ]
+    },
+    {
+      "pergunta": "Como subir minha base de clientes do WhatsApp na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao discutir a importação de planilha de clientes do WhatsApp"
+      ]
+    },
+    {
+      "pergunta": "Qual o procedimento para criar uma automação de pós-venda com delay de 7 dias?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao explicar o fluxo de automação de pós-venda"
+      ]
+    },
+    {
+      "pergunta": "Como posso testar o envio de mensagens de automação antes de ativar?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao falar sobre testes de mensagens de automação"
+      ]
+    },
+    {
+      "pergunta": "Qual o valor mínimo de compra para ativar o gift back na automação?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao configurar o fluxo de gift back e definir o valor mínimo"
+      ]
+    },
+    {
+      "pergunta": "Posso criar modelos de mensagens diferentes para campanhas e automações?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao falar sobre criação e edição de modelos de mensagens"
+      ]
+    },
+    {
+      "pergunta": "Como faço para sincronizar toda minha base de clientes e vendas com a plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao discutir a sincronização de dados de clientes e vendas"
+      ]
+    },
+    {
+      "pergunta": "Existe um passo a passo para configurar o WhatsApp API na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao falar sobre a configuração do WhatsApp API oficial e dúvidas sobre o procedimento"
+      ]
+    },
+    {
+      "pergunta": "Como faço para criar uma campanha de recuperação de carrinho na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao discutir estratégias de campanhas de recuperação de carrinho abandonado"
+      ]
+    },
+    {
+      "pergunta": "Como criar segmentações específicas para minhas campanhas na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM|Marketing",
+      "contextos_frequentes": [
+        "Ao explicar sobre filtros e segmentações para campanhas de marketing"
+      ]
+    },
+    {
+      "pergunta": "Posso usar a matriz RFM para segmentar meus clientes na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Durante explicação sobre a matriz RFM e sua aplicação na segmentação"
+      ]
+    },
+    {
+      "pergunta": "Como faço para criar uma automação de pós-venda na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao falar sobre fluxos automáticos de pós-venda e tarefas manuais"
+      ]
+    },
+    {
+      "pergunta": "Qual o procedimento para configurar o disparo manual de mensagens na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao explicar sobre a ativação de disparos manuais e fluxo de automação"
+      ]
+    },
+    {
+      "pergunta": "Como faço para integrar a minha loja física com a Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao discutir integração com o ERP e uso de planilhas para lojas físicas sem integração direta"
+      ]
+    },
+    {
+      "pergunta": "Qual o custo de envio de mensagens via WhatsApp, e-mail e SMS na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao falar sobre custos de disparo de mensagens e uso de créditos"
+      ]
+    },
+    {
+      "pergunta": "Quais são os planos disponíveis na Zoppy e o que eles incluem?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao solicitar informações sobre planos e funcionalidades inclusas"
+      ]
+    },
+    {
+      "pergunta": "Qual a diferença entre campanha e fluxo de automação na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao explicar sobre disparos em massa e jornadas personalizadas"
+      ]
+    },
+    {
+      "pergunta": "Como criar e personalizar mensagens de automação na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao explicar sobre modelos de mensagens e variáveis personalizadas"
+      ]
+    },
+    {
+      "pergunta": "Quais são os planos e custos para usar o WhatsApp API na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao explicar sobre os custos do WhatsApp API e moedas para disparos"
+      ]
+    },
+    {
+      "pergunta": "Como configurar o envio de e-mails na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao falar sobre a configuração do e-mail e personalização do remetente"
+      ]
+    },
+    {
+      "pergunta": "Como funciona o onboarding e a implementação na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Onboarding",
+      "contextos_frequentes": [
+        "Ao explicar o processo de suporte, treinamentos e suporte na configuração"
+      ]
+    },
+    {
+      "pergunta": "Como gerar relatórios e dashboards na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Ao falar sobre relatórios de influência de vendas, matriz RFM e desempenho"
+      ]
+    },
+    {
+      "pergunta": "Como criar automações de mensagens de aniversário ou de recompra na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao explicar sobre fluxos automáticos baseados em datas e ações do cliente"
+      ]
+    },
+    {
+      "pergunta": "Qual o limite de produtos que posso cadastrar na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao falar sobre segmentação por categoria de produto e cadastro de produtos"
+      ]
+    },
+    {
+      "pergunta": "Como faço para integrar minha plataforma de e-mail com a Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao discutir configurações de canais de disparo e integração de e-mail"
+      ]
+    },
+    {
+      "pergunta": "Como faço para configurar o envio de campanhas por e-mail, WhatsApp e SMS?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao explicar o processo de criação de campanhas e modelos de mensagem"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a automação de fluxo de aniversário na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao explicar os fluxos de automação, incluindo o de aniversário"
+      ]
+    },
+    {
+      "pergunta": "Posso editar os modelos de mensagem de WhatsApp, e-mail e SMS?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Ao falar sobre modelos de mensagens prontos e personalização"
+      ]
+    },
+    {
+      "pergunta": "Como faço para criar uma campanha segmentada para clientes que compraram mais de cinco vezes?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao explicar segmentação de público para campanhas"
+      ]
+    },
+    {
+      "pergunta": "Qual a validade padrão do cupom de giftback e posso alterar esse prazo?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao discutir o funcionamento do giftback e prazos de validade"
+      ]
+    },
+    {
+      "pergunta": "Como faço para importar meus clientes e pedidos do sistema Bling para a Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao falar sobre integração com Bling e importação de dados"
+      ]
+    },
+    {
+      "pergunta": "Como criar templates de WhatsApp na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Durante demonstração das automações de mensageria"
+      ]
+    },
+    {
+      "pergunta": "É possível fazer o envio retroativo de giftback na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao tentar configurar giftback retroativo a uma data anterior"
+      ]
+    },
+    {
+      "pergunta": "Como editar as condições de fluxo de automação na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Ao tentar modificar condições de fluxo que parecem estar rígidas"
+      ]
+    },
+    {
+      "pergunta": "Como criar uma automação de giftback para clientes de primeira compra?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao desejar enviar automaticamente uma mensagem de giftback para novos clientes"
+      ]
+    },
+    {
+      "pergunta": "Como criar uma campanha de disparo pelo WhatsApp na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao montar uma campanha segmentada para clientes campeões"
+      ]
+    },
+    {
+      "pergunta": "Como editar modelos de mensagem para campanhas no WhatsApp?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao querer personalizar mensagens de disparo de campanha"
+      ]
+    },
+    {
+      "pergunta": "Como criar uma campanha de disparo para clientes campeões com segmentação por matriz RFM?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao montar uma campanha de disparo segmentada"
+      ]
+    },
+    {
+      "pergunta": "Como criar uma mensagem de aviso de cashback para clientes campeões?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao montar uma campanha de disparo de mensagem de cashback"
+      ]
+    },
+    {
+      "pergunta": "Como criar uma campanha de disparo de mensagem de aniversário com cupom na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao montar uma campanha de disparo de mensagem de aniversário"
+      ]
+    },
+    {
+      "pergunta": "Como transferir o atendimento de um cliente para outro vendedor na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao tentar transferir atendimento dentro do sistema"
+      ]
+    },
+    {
+      "pergunta": "Como responder com emojis nas mensagens dentro da Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Mensageria",
+      "contextos_frequentes": [
+        "Ao querer usar emojis ao responder clientes"
+      ]
+    },
+    {
+      "pergunta": "Como recuperar mensagens agendadas que foram suspensas na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Ao tentar editar ou cancelar mensagens agendadas que não foram enviadas"
+      ]
+    },
+    {
+      "pergunta": "Como faço para cadastrar o setor de e-mail na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Durante explicação sobre configuração de canais de comunicação"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a configuração do feedback na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Configuração",
+      "contextos_frequentes": [
+        "Ao solicitar informações sobre automações de avaliação e feedback"
+      ]
+    },
+    {
+      "pergunta": "Qual o procedimento para criar relatórios e dashboards na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Relatórios",
+      "contextos_frequentes": [
+        "Durante explicação sobre relatórios e análise de dados"
+      ]
+    },
+    {
+      "pergunta": "Quais os planos e preços disponíveis na Zoppy?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Preços",
+      "contextos_frequentes": [
+        "Ao falar sobre custos e planos da plataforma"
+      ]
+    },
+    {
+      "pergunta": "Como funciona a automação de mensagens de WhatsApp, e-mail e SMS?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Automação",
+      "contextos_frequentes": [
+        "Durante explicação sobre automações de marketing e mensageria"
+      ]
+    },
+    {
+      "pergunta": "Como faço para criar uma campanha de disparo de mensagens na plataforma?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Marketing",
+      "contextos_frequentes": [
+        "Ao explicar o processo de criação de campanhas pontuais"
+      ]
+    },
+    {
+      "pergunta": "Como configurar o fluxo de automação para clientes fidelizados?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "CRM",
+      "contextos_frequentes": [
+        "Durante demonstração de fluxo de automação baseado em comportamento"
+      ]
+    },
+    {
+      "pergunta": "Como faço para integrar a plataforma com outras ferramentas de e-commerce ou CRM?",
+      "count": 1,
+      "percent": "2.0%",
+      "categoria": "Integração",
+      "contextos_frequentes": [
+        "Ao discutir sobre integrações com sistemas externos"
+      ]
+    }
+  ],
+  "por_categoria": {
+    "Mensageria": 100,
+    "CRM": 48,
+    "Automações": 3,
+    "Automação": 37,
+    "Integração": 64,
+    "Importação": 1,
+    "Marketing": 38,
+    "Configuração": 45,
+    "Relatórios": 35,
+    "Automação|Mensageria": 3,
+    "Preços": 39,
+    "Automação|Relatórios": 1,
+    "CRM|Marketing": 4,
+    "Configuração|Mensageria": 1,
+    "Onboarding|Implementação": 1,
+    "Onboarding": 17,
+    "Modelos de mensagem": 2,
+    "Automações de marketing": 1,
+    "Fluxos|Automação": 3,
+    "Segmentação|Campanhas": 1,
+    "Segmentação": 2,
+    "Automação de mensageria": 5,
+    "Automação de marketing": 1,
+    "Dados e Relatórios": 1,
+    "Marketing e campanhas": 2,
+    "Automação de vendas": 1,
+    "CRM|Campanhas": 1,
+    "Integração|Mensageria": 1,
+    "CRM|Segmentos": 1,
+    "Campanhas|Configuração": 1,
+    "Performance": 1,
+    "CRM|Segmentação": 1,
+    "CRM|Automação": 2
+  }
+}
